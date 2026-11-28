@@ -3828,6 +3828,11 @@
       "source": "/blogs/tax-consultant-near-me-north-nazimabad-karachi",
       "destination": "/blogs/tax-consultant-north-nazimabad-karachi",
       "permanent": true
+    },
+    {
+      "source": "/blogs/tax-clearance-certificate-pakistan",
+      "destination": "/blogs/section-8-tax-clearance-certificate-abroad-pakistan",
+      "permanent": true
     }
   ]
 }
