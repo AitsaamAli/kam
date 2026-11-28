@@ -2,7 +2,7 @@
 
 > Answers to the questions people most often ask Kamboh Associates, taken word for word from the FAQ sections of the pages linked under each heading. Tax content covers Pakistan (tax year 2026). Web development content covers Kamboh Associates Digital.
 
-Updated: 2026-11-27
+Updated: 2026-11-28
 Short index: https://kambohassociates.com/llms.txt
 
 Contact: WhatsApp or call +92 328 4675162, email info@kambohassociates.com, office at Shop No 34 Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore 54660, Pakistan. Monday to Saturday 9:00 AM to 6:00 PM, Friday 9:00 AM to 12:30 PM.
@@ -707,7 +707,7 @@ Q: Is the extra non-filer withholding refundable?
 A: Generally no. The higher non-filer deduction is the cost of not being on the list, so becoming a filer before a large transaction is usually cheaper than paying the difference.
 
 Q: Which transactions does the calculator cover?
-A: Bank cash withdrawals and banking transactions, property purchase and sale, new vehicle registration, dividends and contract or supply payments.
+A: Bank cash withdrawals above Rs 50,000 a day (section 231AB), property purchase and sale (sections 236K and 236C) and dividends (section 150). Vehicle and contract rates depend on engine size, value or the type of payment, so they are not in this tool.
 
 ## Income Tax Calculator Pakistan 2026–27 — FBR Slabs
 URL: https://kambohassociates.com/tax-calculator
@@ -2496,7 +2496,7 @@ A: A capital loss on property can only be set off against capital gains from oth
 
 ## Property Transfer Tax 2026-27 Pakistan — 236C & 236K New Rates Guide
 URL: https://kambohassociates.com/blogs/property-transfer-tax-2026-27-pakistan-236c-236k
-Summary: Budget 2026-27 halved property transfer WHT. Buyer (236K) from 2.5% to 1.25%. Seller (236C) from 5.5% to 2.75%.
+Summary: Budget 2026-27 replaced property WHT slabs with flat ATL rates: 236K buyer 1.25% (was 1.5%-2.5%), 236C seller 2.75% (was 4.5%-5.5%). Examples inside.
 
 Q: I am buying property in August 2026. What 236K rate do I pay?
 A: August 2026 falls under Tax Year 2027 (July 2026 – June 2027). The new rate of 1.25% (filer) or 10.5% (non-filer, up to Rs 50m; 14.5% to Rs 100m, 18.5% above) applies. If you are an active filer, you pay 1.25% of the higher of FBR value or deed value.
@@ -2511,7 +2511,7 @@ Q: Do 236C and 236K apply on agricultural land?
 A: Generally, 236C and 236K apply to "immovable property" as defined in FBR's Schedule of valuation rates. Agricultural land in non-urban areas is typically outside FBR's urban valuation table and may not be subject to these sections. However, peri-urban or categorized agricultural land can be captured. Confirm the FBR valuation status of the specific land before your transaction.
 
 Q: I sold property in June 2026. Am I subject to old or new rates?
-A: If the registration deed was executed and registered before June 30, 2026 (end of Tax Year 2026), the old rates apply: 5.5% for sellers under 236C (if filer). If registration happened from July 1, 2026 onwards, the new rate of 2.75% applies.
+A: If the registration deed was executed and registered before June 30, 2026 (end of Tax Year 2026), the old rates apply: 4.5% to 5.5% by value for sellers on the ATL under 236C (4.5% up to Rs 50 million, 5% to Rs 100 million, 5.5% above). If registration happened from July 1, 2026 onwards, the new rate of 2.75% applies.
 
 Q: What is Capital Gains Tax on property — is it affected?
 A: Capital Gains Tax (CGT) on the profit from property sale was not directly changed in Budget 2026-27 in the same way as 236C/236K. CGT rates depend on holding period (how long you owned the property) and filer status. 236C WHT is separate from CGT — 236C is an advance tax on the gross sale value, while CGT is on the net profit (sale price minus purchase price and costs). Both are adjustable in your income tax return if you are a filer.
