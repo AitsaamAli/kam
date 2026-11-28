@@ -91,7 +91,7 @@ PILLAR = dict(
 <li><strong>Register on goAML separately.</strong> Reports go to the Financial Monitoring Unit (FMU), not FBR, through goAML. FBR's FAQs say every reporting entity must register on goAML to file STRs and CTRs. Do this straight after FBR registration, before you need to file anything.</li>
 <li><strong>Keep the registration current.</strong> Inform FBR when owners, partners, directors, the compliance officer or the business address change.</li>
 </ol>
-<p>Which FBR office supervises you depends on where the business operates. Under S.R.O. 1497(I)/2026 dated 2 September 2026, the Directorate General has all-Pakistan jurisdiction, with Directors at Islamabad, Karachi, Lahore and Quetta. The Lahore Directorate, for example, covers businesses within the jurisdiction of RTO-I and RTO-II Lahore, CTO Lahore, LTO Lahore and Multan, and the RTOs of Sialkot, Gujranwala, Faisalabad, Sargodha, Multan, Sahiwal and Bahawalpur.</p>
+<p>Which FBR office supervises you depends on where the business operates. Under S.R.O. 1497(I)/2026 dated 2 September 2026, the Directorate General has all-Pakistan jurisdiction, with Directors at Islamabad, Karachi, Lahore, Quetta and Khyber Pakhtunkhwa. The Lahore Directorate, for example, covers businesses within the jurisdiction of RTO-I and RTO-II Lahore, CTO Lahore, LTO Lahore and Multan, and the RTOs of Sialkot, Gujranwala, Faisalabad, Sargodha, Multan, Sahiwal and Bahawalpur.</p>
 
 <h2 id="obligations">The Eight Duties That Start After Registration</h2>
 {table(["Duty", "What FBR expects", "Legal reference"], [

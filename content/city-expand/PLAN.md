@@ -80,7 +80,7 @@ FBR's own Lahore valuation table (S.R.O. 1722(I)/2024, s.68; rows 1330-1363 amen
 | 4 | done: Sindh + Balochistan towns, Sadiqabad (`part45.py`) | see git log | 22 Nov 2026 |
 | 5 | done: KP towns (`part45.py`); 7 AJK + 4 GB pages wait for official data | see git log | 22 Nov 2026 |
 | 6 | not started | | |
-| 7 | not started | | |
+| 7 | 7a done: 43 Karachi + Peshawar areas (`part7.py`; FBR valuation S.R.O. 1724(I)/2024 Karachi per sq ft, S.R.O. 1710(I)/2024 Peshawar per marla; census sub-divisions; S.R.O. 1497 directors); 4 duplicates 301-merged. 7b left: Faisalabad 14, Multan 11 (khasra-level SRO tables), Quetta 4, Hyderabad 3, Gujranwala 2, Sialkot 1; no official area row: Karachi bahadurabad, defence-view, hyderi, kharadar, mehmoodabad, seaview, tariq-road, timber-market; Peshawar phase-4, saddar; profession pages lawyers/restaurant-owners (Karachi), retailers (Faisalabad), manufacturers (Gujranwala), textile-exporters (Sialkot) | see git log | 28 Nov 2026 |
 | 8–10 | first pass: 47 Lahore areas with verified group facts (`lahore.py`: DHA, Walled City gates, PIEDMC estates, census tehsils, housing societies); 237 left (LDA schemes, cantonment-only, roads/markets, 87 block/sector and 11 'near' pages) for owner sources/decision | see git log | 22 Nov 2026 |
 | 9 | not started | | |
 | 10 | not started | | |
