@@ -3808,6 +3808,26 @@
       "source": "/blogs/tax-consultant-ferozewala-lahore",
       "destination": "/blogs/tax-consultant-ferozewala",
       "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-mauripur-karachi",
+      "destination": "/blogs/tax-consultant-maripur-karachi",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-defence-phase-2-karachi",
+      "destination": "/blogs/tax-consultant-dha-phase-2-karachi",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-near-me-malir-karachi",
+      "destination": "/blogs/tax-consultant-malir-karachi",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-near-me-north-nazimabad-karachi",
+      "destination": "/blogs/tax-consultant-north-nazimabad-karachi",
+      "permanent": true
     }
   ]
 }
