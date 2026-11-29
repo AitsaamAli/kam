@@ -86,6 +86,6 @@ FBR's own Lahore valuation table (S.R.O. 1722(I)/2024, s.68; rows 1330-1363 amen
 | 8–10 third pass | done 29 Nov 2026 (`lahore2.py`): 33 Lahore pages got Local Tax Facts; 27 of them an FBR value section (S.R.O. 1722(I)/2024 rows matched by name); Gulberg 1/2/5, Liberty Chowk, Shad Bagh West, Shadbagh East share a row with another page (value in Short answer/FAQ only). Merged (301): wapda-town-lahore-lahore, gulshan-e. Decided by data, left as they are (~63 pages): DHA phase 8/9, Q and Y blocks (S.R.O. 876(I)/2026 text substitutes columns 6-7 but its table also changes column 4: residential value uncertain), AIT blocks, LDA Avenue, cantt, Model Town Commercial, Main Boulevard, Nishtar Town, Ravi Town, Thokar Niaz Baig and other pages with no own FBR row | see git log | 29 Nov 2026 |
 | 9 | see 8–10 | | |
 | 10 | see 8–10 | | |
-| 11 | not started | | |
-| 12 | not started | | |
-| 13 | not started | | |
+| 11 | done 29 Nov 2026 (`part11.py`, parts 11-13 together): 172 income-tax-filing / ntn-registration pages got a Short answer, an intent facts table (ITO ss.114, 116, 118, 182 for filing; ss.181, 181A, 182A, FBR office, S.R.O. 1497 director, provincial services authority for NTN) and 2 FAQs; facts reused from each city's verified tax-consultant table. Left as they are (no verified city facts table): AJK and GB cities, chishtian, depalpur, fort-abbas, haroonabad, haveli-lakha, kamoke, renala-khurd, dinga, pishin, rajanpur, pakistanis-dubai | see git log | 29 Nov 2026 |
+| 12 | done 29 Nov 2026 (`part11.py`, with 11-13): see row 11 | | 29 Nov 2026 |
+| 13 | done 29 Nov 2026 (`part11.py`, with 11-13): see row 11 | | 29 Nov 2026 |

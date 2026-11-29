@@ -828,7 +828,8 @@
     "blogs/income-tax-filing-wah-cantt",
     "blogs/income-tax-filing-wazirabad",
     "blogs/income-tax-filing-zafarwal"
-   ]
+   ],
+   "status": "done 29 Nov 2026 via part11.py (see PLAN.md)"
   },
   {
    "n": 12,
@@ -894,7 +895,8 @@
     "blogs/ntn-registration-lakki-marwat",
     "blogs/ntn-registration-lalamusa",
     "blogs/ntn-registration-larkana"
-   ]
+   ],
+   "status": "done 29 Nov 2026 via part11.py (see PLAN.md)"
   },
   {
    "n": 13,
@@ -959,7 +961,8 @@
     "blogs/ntn-registration-zhob",
     "ntn-registration-gulberg-lahore",
     "ntn-registration-lahore"
-   ]
+   ],
+   "status": "done 29 Nov 2026 via part11.py (see PLAN.md)"
   }
  ]
 }
