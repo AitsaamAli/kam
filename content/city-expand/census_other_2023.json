@@ -308,7 +308,7 @@
 "hh": "5.7",
 "pop2017": "393,374",
 "growth": "2.23",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "MIRO KHAN TALUKA": {
 "kind": "TALUKA",
@@ -318,7 +318,7 @@
 "hh": "6.2",
 "pop2017": "157,934",
 "growth": "2.44",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "NASIRABAD TALUKA": {
 "kind": "TALUKA",
@@ -328,7 +328,7 @@
 "hh": "5.8",
 "pop2017": "151,410",
 "growth": "2.42",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "QUBO SAEED KHAN TALUKA": {
 "kind": "TALUKA",
@@ -338,7 +338,7 @@
 "hh": "5.3",
 "pop2017": "85,767",
 "growth": "2.48",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "SHAHDAD KOT TALUKA": {
 "kind": "TALUKA",
@@ -348,7 +348,7 @@
 "hh": "5.5",
 "pop2017": "202,564",
 "growth": "1.78",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "WARAH TALUKA": {
 "kind": "TALUKA",
@@ -358,7 +358,7 @@
 "hh": "5.2",
 "pop2017": "229,519",
 "growth": "1.69",
-"district": "JAMSHORO"
+"district": "QAMBAR SHAHDADKOT"
 },
 "KARACHI CENTRAL DISTRICT": {
 "kind": "DISTRICT",
@@ -948,7 +948,7 @@
 "hh": "5.5",
 "pop2017": "301,544",
 "growth": "1.53",
-"district": "MIRPUR KHAS"
+"district": "NAUSHAHRO FEROZE"
 },
 "KANDIARO TALUKA": {
 "kind": "TALUKA",
@@ -958,7 +958,7 @@
 "hh": "5.7",
 "pop2017": "322,376",
 "growth": "1.70",
-"district": "MIRPUR KHAS"
+"district": "NAUSHAHRO FEROZE"
 },
 "MEHRABPUR TALUKA": {
 "kind": "TALUKA",
@@ -968,7 +968,7 @@
 "hh": "5.6",
 "pop2017": "246,649",
 "growth": "1.76",
-"district": "MIRPUR KHAS"
+"district": "NAUSHAHRO FEROZE"
 },
 "MORO TALUKA": {
 "kind": "TALUKA",
@@ -978,7 +978,7 @@
 "hh": "5.3",
 "pop2017": "368,579",
 "growth": "1.72",
-"district": "MIRPUR KHAS"
+"district": "NAUSHAHRO FEROZE"
 },
 "NAUSHAHRO FEROZE TALUKA": {
 "kind": "TALUKA",
@@ -988,7 +988,7 @@
 "hh": "5.5",
 "pop2017": "372,899",
 "growth": "1.53",
-"district": "MIRPUR KHAS"
+"district": "NAUSHAHRO FEROZE"
 },
 "SANGHAR DISTRICT": {
 "kind": "DISTRICT",
@@ -1068,7 +1068,7 @@
 "hh": "5.4",
 "pop2017": "477,993",
 "growth": "1.82",
-"district": "SANGHAR"
+"district": "SHAHEED BENAZIRABAD"
 },
 "KAZI AHMED TALUKA": {
 "kind": "TALUKA",
@@ -1078,7 +1078,7 @@
 "hh": "5.5",
 "pop2017": "348,944",
 "growth": "2.43",
-"district": "SANGHAR"
+"district": "SHAHEED BENAZIRABAD"
 },
 "NAWABSHAH TALUKA": {
 "kind": "TALUKA",
@@ -1088,7 +1088,7 @@
 "hh": "5.8",
 "pop2017": "413,402",
 "growth": "2.60",
-"district": "SANGHAR"
+"district": "SHAHEED BENAZIRABAD"
 },
 "SAKRAND TALUKA": {
 "kind": "TALUKA",
@@ -1098,7 +1098,7 @@
 "hh": "5.2",
 "pop2017": "373,167",
 "growth": "2.30",
-"district": "SANGHAR"
+"district": "SHAHEED BENAZIRABAD"
 },
 "SHIKARPUR DISTRICT": {
 "kind": "DISTRICT",
@@ -1308,7 +1308,7 @@
 "hh": "5.0",
 "pop2017": "237,011",
 "growth": "0.69",
-"district": "TANDO AHYAR"
+"district": "TANDO MUHAMMAD KHAN"
 },
 "THARPARKAR DISTRICT": {
 "kind": "DISTRICT",
@@ -1980,7 +1980,7 @@
 "hh": "6.4",
 "pop2017": "100,644",
 "growth": "3.45",
-"district": "MOHMAND"
+"district": "NORTH WAZIRISTAN"
 },
 "NOWSHERA DISTRICT": {
 "kind": "DISTRICT",
