@@ -3833,6 +3833,16 @@
       "source": "/blogs/tax-clearance-certificate-pakistan",
       "destination": "/blogs/section-8-tax-clearance-certificate-abroad-pakistan",
       "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-d12-islamabad",
+      "destination": "/blogs/tax-consultant-d-12-islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-g13-islamabad",
+      "destination": "/blogs/tax-consultant-g-13-islamabad",
+      "permanent": true
     }
   ]
 }
