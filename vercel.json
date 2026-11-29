@@ -3843,6 +3843,16 @@
       "source": "/blogs/tax-consultant-g13-islamabad",
       "destination": "/blogs/tax-consultant-g-13-islamabad",
       "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-wapda-town-lahore-lahore",
+      "destination": "/tax-consultant-wapda-town-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tax-consultant-gulshan-e-lahore",
+      "destination": "/tax-consultant-gulshan-ravi-lahore",
+      "permanent": true
     }
   ]
 }
