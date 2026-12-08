@@ -1,0 +1,38 @@
+# Full-site audit, 8 December 2026
+
+Reproduce: `python3 content/audit-2026/audit.py` (offline, all HTML) and `python3 content/audit-2026/live.py` (live HTTP).
+Every finding has a stable check ID; `findings.json` lists each one with status `open` or `reviewed` (+ reason).
+
+## Scope
+2,116 HTML files; 1,965 indexable URLs; 1,965 sitemap URLs; 755 redirects; llms.txt files.
+Checks: redirects (RD1-4), sitemap/robots (SM1-3, R1-2), titles (T1-5), meta descriptions (D1-5), canonicals (C1-5),
+H1 (H1-2), lang/viewport (A1-2), Open Graph (O1-3), images alt/size/lazy (I1-3), mixed content (X1), page weight (P1-2),
+JSON-LD validity, ratings, FAQ visibility, multiple FAQPage, article author/dates (S1-6), owner and spam-policy rules
+(F1 24/7, F2 'FBR Certified', F3 ratings/stars, F4 TCC claims, F5 stale facts, F6 author credentials, F7 tax/digital
+cross-links), thin/duplicate bodies (W1-2), internal links (L1 broken, L2 via redirect, L3 orphan, L4 missing asset,
+L5 .html links), llms.txt (G1-4), plus overlap gate (680/680), NAP, hreflang and live status.
+
+## Fixed in this PR
+| Check | Found | Fix |
+|---|---|---|
+| S3 FAQ schema question not visible (Google FAQ rule) | 11 on 7 pages | `fix_faq.py`: schema text aligned to visible text (4 pages); missing Q&A added visibly (Zhob x2, DG Khan) |
+| L2 internal links through a redirect | 101 on 34 pages | `fix_links.py`: pointed at final URL; 5 'Nishtar Colony' list items whose target was merged removed |
+| L3 orphan page | 1 | contextual link from /blogs/overseas-pakistani-tax-filing-2026 |
+| F5 stale deadline (30 Sep as open) | 1 page | `fix_facts.py`: IRIS-live page text + dated note (31 Oct 2026, passed) |
+| F5 s.7E present tense without note | 1 page | Islamabad filing page: 'omitted by Finance Act 2026' note |
+| F3 star glyphs | 2 pages + star icon by every GBP link (1,627 footers, 13 badges) | removed / Google icon (`fix_star_icons.py`, footer source in ui-2026/apply.py) |
+| Audit false positives (apostrophes in attributes, JS `<title>`) | D2 2, D4 15, T5 1 | regex fixed |
+
+## Clean (0 findings)
+Redirect chains/loops, sitemap vs noindex/redirect, canonicals, H1, lang/viewport, OG, JSON-LD validity, rating schema,
+broken links, missing assets, llms.txt links and lines, 'FBR Certified', TCC claims, stale cash-withdrawal rate,
+duplicate bodies, NAP (one phone +92 328 4675162, one address), hreflang (16 pages, reciprocal), live: 1,965/1,965 URLs 200
+without X-Robots-Tag noindex, 755/755 redirects to the right target (301/308).
+
+## Reviewed, not changed (reasons in findings.json)
+- T3: 234 titles over 65 characters (owner rule: titles stay unless asked).
+- F7: /digital footer 'Privacy' links to /privacy (owner decision: keep, or separate /digital/privacy).
+- X1: 78 links to http://www.srb.gos.pk/ (SRB https certificate fails; no https redirect).
+- P2: /blogs is 1.27 MB raw (about 150 KB gzipped).
+- F1, F6, F5-236C, some F3: hand-checked false positives.
+- Owner item: '5000+ Clients' badge on /blogs/why-kamboh-associates-best-tax-consultant-pakistan cannot be verified from /about.
