@@ -246,12 +246,19 @@ def main():
                          (r"sro 1006\(i\)/20(21|24)", "F8-wrong-source-sro-1006"),
                          (r"100% (exemption|tax credit)[^.]{0,40}(section )?65f|65f[^.]{0,40}100%", "F8-omitted-65f-it-credit"),
                          (r"0\.25%[^.]{0,80}section 153\b|section 153\b[^.]{0,40}0\.25%", "F8-it-export-wrong-section-153"),
+                         (r"sro 1125|1125\(i\)/2023", "F8-unverified-sro-1125"),
+                         (r"669\(i\)/2026", "F8-unverified-sro-669"),
+                         (r"(adsense|youtube|tiktok|creator fund)[^.]{0,60}0\.25%", "F8-social-media-not-0.25"),
                          (r"(licensed|certified|chartered) tax (consultant|practitioner|advisor)[^.]{0,40}aitsaam|aitsaam[^.]{0,60}(licensed|certified|chartered|itp|tax advocate)", "F6-author-credential-claim")]:
             mm = re.search(pat, low)
             if mm and cid == "F5-stale-deadline" and "extended the tax year 2026 deadline" in low:
                 mm = None  # page carries the dated ka-update correction note
             if mm and cid == "F5-section-7e-present-tense" and "omitted by the finance act 2026" in low:
                 mm = None
+            if mm and cid == "F8-social-media-not-0.25" and "154b" in low[max(0, mm.start() - 120): mm.end() + 250]:
+                mm = None  # sentence says platform revenue is s.154B (5%), not 0.25%
+            if mm and cid == "F8-omitted-65f-it-credit" and "omitted" in low[mm.start(): mm.end() + 60]:
+                mm = None  # states the credit was omitted (correct)
             if mm:
                 add(cid, u, low[max(0, mm.start() - 50): mm.end() + 50])
         if re.search(r"0\.25%", low) and re.search(r"freelanc|adsense|fiverr|upwork|payoneer|it export", low) \
