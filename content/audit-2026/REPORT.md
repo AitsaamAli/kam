@@ -57,3 +57,12 @@ Still open (next fix, not done here): about 24 freelancer/creator pages still sa
 AdSense earners pay 0.25%, and some describe an option to choose slab rates instead. Each sentence needs the PSEB condition
 (else 1%), and the opt-out wording needs checking against s.154A. Site-wide overlap: about 37 pages outside the gate set share
 15-38% text (lawyers/doctors 38%, Shopify/software-house 36%, Upwork/Amazon 33%, Fiverr/TikTok 33%, calculators 25-29%).
+
+## Fact fix 2 (8 Dec 2026): IT export, creators, s.153
+
+- S.R.O. 1125(I)/2023 ("100% IT export exemption") had no FBR source and contradicts the ITO; removed from 8 pages. /export-services-tax-exemption-pakistan rewritten at the same URL around s.154A (H1, schema, FAQ).
+- "IT export exemption / zero tax / full refund" claims replaced with s.154A (0.25% PSEB / 1%, final tax) on 20 pages; testimonials kept.
+- Creator pages: s.154B 5% box (11 pages); AdSense/TikTok no longer 0.25%.
+- s.153 rates corrected (goods 5/5.5%, services 4-15%, contracts 7.5/8%, minimum tax s.153(3)) on 9 pages incl. /withholding-tax and the WHT rate cards; s.154B row added.
+- S.R.O. 669(I)/2026 and 1691(I)/2026 references removed (unverified).
+- New audit checks F8 (SRO 1125/669, social media 0.25%). Audit OPEN 0; gate 680/680.
