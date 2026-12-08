@@ -36,3 +36,24 @@ without X-Robots-Tag noindex, 755/755 redirects to the right target (301/308).
 - P2: /blogs is 1.27 MB raw (about 150 KB gzipped).
 - F1, F6, F5-236C, some F3: hand-checked false positives.
 - Owner item: '5000+ Clients' badge on /blogs/why-kamboh-associates-best-tax-consultant-pakistan cannot be verified from /about.
+
+## Cross-verification pass (8 Dec 2026, second method)
+Independent checks, not done by the first pass: site-wide 8-gram overlap on all 1,965 indexable pages (not only the 680-page
+gate set), live SERPs for two money keywords (Pakistan, desktop), competitor llms.txt/schema, and a fact check of tax claims
+against the ITO amended to 30.06.2026.
+
+Found and fixed (`fix_it_export.py`; new audit checks F8/F9 stop regressions):
+- 'SRO 1006(I)/2024' (and '/2021') cited on 9 pages as the IT export tax source. It is a Customs Rules amendment (Gwadar PKR
+  trade). True source: ITO s.154A(1)(a) + First Schedule Part III Division IVA: 0.25% only for exporters registered with and
+  certified by PSEB, tax years 2024-2029 (Finance Act 2026 replaced 2026 with 2029); any other services export 1%; final under
+  s.154A(2) once the return is filed.
+- 'Section 153' given as the 0.25% section (foreign remittance, AdSense) on 8 pages: corrected to s.154A.
+- '100% exemption under Section 65F ... to June 2029' on 5 pages and '0% tax for PSEB companies' on the exemptions guide:
+  s.65F(1)(c) was omitted by the Finance Act 2022 and Second Schedule clause (133) by the Finance Act 2021. Corrected.
+- '80% of remittances via banking channels' condition (from the omitted clauses): removed.
+- Karachi guide: goods export WHT 1% -> 1.25% (Division IV, Finance Act 2026).
+
+Still open (next fix, not done here): about 24 freelancer/creator pages still say in general terms that freelancers or
+AdSense earners pay 0.25%, and some describe an option to choose slab rates instead. Each sentence needs the PSEB condition
+(else 1%), and the opt-out wording needs checking against s.154A. Site-wide overlap: about 37 pages outside the gate set share
+15-38% text (lawyers/doctors 38%, Shopify/software-house 36%, Upwork/Amazon 33%, Fiverr/TikTok 33%, calculators 25-29%).

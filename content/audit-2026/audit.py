@@ -22,6 +22,9 @@ REVIEWED = {
  ("F3-rating-or-review-count", "/digital/blog/reviews-testimonials-on-website"): "'0 reviews' is advice text, not a count.",
  ("F3-rating-or-review-count", "/blogs/why-kamboh-associates-best-tax-consultant-pakistan"): "matched 'Reviews on Google' link (no count, no stars). Separate owner item: the '5000+ clients' claim cannot be verified from /about.",
  ("F5-check-236c-rate", "*"): "both pages state the old TY2026 slabs next to the current 2.75% / 11.5% (old vs new table), which is correct.",
+ ("F8-it-export-wrong-section-153", "/blogs/best-tax-consultant-islamabad-2026"): "two table cells: 'IT export WHT 0.25%' next to a separate doctor row 'Section 153 WHT'; not one claim.",
+ ("F8-it-export-wrong-section-153", "/blogs/tax-for-youtube-content-creators-pakistan-2026"): "corrected to s.154A; the remaining 'Section 153' is the next table row (local brand deal, 10% WHT).",
+ ("F9-it-export-0.25-without-pseb-condition", "/blogs/kamboh-associates-reviews-pakistan-tax-consultant"): "0.25% appears only inside client testimonials; owner rule: keep testimonial text.",
  ("F6-author-credential-claim", "*"): "regex hit the article titles ('chartered accountant'); the byline reads 'By Aitsaam Ali, Author' only.",
  ("T3-title-over-65-chars", "*"): "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only.",
  ("X1-insecure-http-reference", "*"): "all are http://www.srb.gos.pk/ (Sindh Revenue Board). Checked 8 Dec 2026: SRB's https certificate chain fails verification and http does not redirect to https, so the official http URL is kept.",
@@ -240,6 +243,9 @@ def main():
                          (r"(deadline|due date)[^.]{0,40}(is|:)\s*30 september 2026", "F5-stale-deadline"),
                          (r"section 7e (imposes|applies|is charged|requires)", "F5-section-7e-present-tense"),
                          (r"236c[^.]{0,60}\b(3|3\.5|4|4\.5|5|5\.5)%", "F5-check-236c-rate"),
+                         (r"sro 1006\(i\)/20(21|24)", "F8-wrong-source-sro-1006"),
+                         (r"100% (exemption|tax credit)[^.]{0,40}(section )?65f|65f[^.]{0,40}100%", "F8-omitted-65f-it-credit"),
+                         (r"0\.25%[^.]{0,80}section 153\b|section 153\b[^.]{0,40}0\.25%", "F8-it-export-wrong-section-153"),
                          (r"(licensed|certified|chartered) tax (consultant|practitioner|advisor)[^.]{0,40}aitsaam|aitsaam[^.]{0,60}(licensed|certified|chartered|itp|tax advocate)", "F6-author-credential-claim")]:
             mm = re.search(pat, low)
             if mm and cid == "F5-stale-deadline" and "extended the tax year 2026 deadline" in low:
@@ -248,6 +254,9 @@ def main():
                 mm = None
             if mm:
                 add(cid, u, low[max(0, mm.start() - 50): mm.end() + 50])
+        if re.search(r"0\.25%", low) and re.search(r"freelanc|adsense|fiverr|upwork|payoneer|it export", low) \
+                and not re.search(r"pseb|software export board", low):
+            add("F9-it-export-0.25-without-pseb-condition", u, "0.25% applies only to PSEB-registered IT/ITeS exporters (ITO s.154A(1)(a), Div IVA); others 1%")
         wc = len(body_text.split())
         if wc < 300:
             add("W1-under-300-words", u, wc)
