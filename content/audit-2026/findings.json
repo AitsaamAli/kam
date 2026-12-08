@@ -133,6 +133,13 @@
   "note": "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only."
  },
  {
+  "check": "F8-it-export-wrong-section-153",
+  "page": "/blogs/best-tax-consultant-islamabad-2026",
+  "detail": "r f-11, i-8, g-8 pseb registration, it export wht 0.25% doctor / medical consultant h-8, f-6, g-6 dual income (salary + practice), section 153 wht property investor dha, bahria, f/e sector wea",
+  "status": "reviewed",
+  "note": "two table cells: 'IT export WHT 0.25%' next to a separate doctor row 'Section 153 WHT'; not one claim."
+ },
+ {
   "check": "T3-title-over-65-chars",
   "page": "/blogs/best-tax-consultant-ntn-registration-lahore-what-to-look-for",
   "detail": "69: Best Tax Consultant for NTN Registration in Lahore — What to Look For",
@@ -509,6 +516,13 @@
   "detail": "66: Kai Saal Ke Return Pending Hain — Backlog Catch-Up Ka Sahi Tareeqa",
   "status": "reviewed",
   "note": "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only."
+ },
+ {
+  "check": "F9-it-export-0.25-without-pseb-condition",
+  "page": "/blogs/kamboh-associates-reviews-pakistan-tax-consultant",
+  "detail": "0.25% applies only to PSEB-registered IT/ITeS exporters (ITO s.154A(1)(a), Div IVA); others 1%",
+  "status": "reviewed",
+  "note": "0.25% appears only inside client testimonials; owner rule: keep testimonial text."
  },
  {
   "check": "T3-title-over-65-chars",
@@ -1902,6 +1916,13 @@
   "detail": "70: Tax for YouTube Content Creators in Pakistan 2026 - AdSense Income Tax",
   "status": "reviewed",
   "note": "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only."
+ },
+ {
+  "check": "F8-it-export-wrong-section-153",
+  "page": "/blogs/tax-for-youtube-content-creators-pakistan-2026",
+  "detail": "foreign remittance via bank — section 154a 1%, or 0.25% if pseb-registered (final) brand deal with pakistani company local company section 153 services wht deducted by brand 10% wht (adjustabl",
+  "status": "reviewed",
+  "note": "corrected to s.154A; the remaining 'Section 153' is the next table row (local brand deal, 10% WHT)."
  },
  {
   "check": "T3-title-over-65-chars",
