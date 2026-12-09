@@ -8,7 +8,7 @@ from datetime import date
 
 ROOT = "/home/user/kam/"
 SITE = "https://kambohassociates.com"
-TODAY = date(2026, 12, 8).isoformat()
+TODAY = date.today().isoformat()
 EXCL_DIRS = ("content/", "node_modules/", "content-batches/", "outreach/", "project-history/", "reports/", "schema/",
              "searchops-team/", "seo_output/", "gsc_export_temp/", "gsc_valid_temp/", ".git/")
 EXCL_FILES = {"news/_TEMPLATE.html"}
