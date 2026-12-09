@@ -82,10 +82,10 @@ MSGS = [
     'Office: Awan Town, Lahore &middot; <a href="tel:+923284675162">0328-4675162</a>',
 ]
 _ITEMS = "".join(f'<span class="ka-s-item">{m}</span>' for m in MSGS)
-STRIP = ('<div class="ka-strip ka-marquee"><div class="ka-track">'
+STRIP = ('<div class="ka-strip ka-marquee" data-nosnippet><div class="ka-track">'
          f'<div class="ka-group">{_ITEMS}</div><div class="ka-group" aria-hidden="true">{_ITEMS}</div>'
          '</div></div>')
-MBAR = ('<div class="ka-mbar" role="region" aria-label="Contact Kamboh Associates">'
+MBAR = ('<div class="ka-mbar" data-nosnippet role="region" aria-label="Contact Kamboh Associates">'
         '<a class="ka-call" href="tel:+923284675162"><i class="fas fa-phone" aria-hidden="true"></i> Call</a>'
         '<a class="ka-wa" href="https://wa.me/923284675162" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></div>')
 

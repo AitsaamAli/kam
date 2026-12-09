@@ -24,6 +24,7 @@ REVIEWED = {
  ("F5-check-236c-rate", "*"): "both pages state the old TY2026 slabs next to the current 2.75% / 11.5% (old vs new table), which is correct.",
  ("F8-it-export-wrong-section-153", "/blogs/best-tax-consultant-islamabad-2026"): "two table cells: 'IT export WHT 0.25%' next to a separate doctor row 'Section 153 WHT'; not one claim.",
  ("F8-it-export-wrong-section-153", "/blogs/tax-for-youtube-content-creators-pakistan-2026"): "corrected to s.154A; the remaining 'Section 153' is the next table row (local brand deal, 10% WHT).",
+ ("F9-it-export-0.25-without-pseb-condition", "/blogs/pos-integration-fbr-pakistan"): "0.25% here is the s.113 minimum tax for integrated Tier-1 FMCG retailers (Div IX), not the s.154A IT export rate.",
  ("F9-it-export-0.25-without-pseb-condition", "/blogs/kamboh-associates-reviews-pakistan-tax-consultant"): "0.25% appears only inside client testimonials; owner rule: keep testimonial text.",
  ("F6-author-credential-claim", "*"): "regex hit the article titles ('chartered accountant'); the byline reads 'By Aitsaam Ali, Author' only.",
  ("T3-title-over-65-chars", "*"): "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only.",
