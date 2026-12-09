@@ -66,3 +66,10 @@ AdSense earners pay 0.25%, and some describe an option to choose slab rates inst
 - s.153 rates corrected (goods 5/5.5%, services 4-15%, contracts 7.5/8%, minimum tax s.153(3)) on 9 pages incl. /withholding-tax and the WHT rate cards; s.154B row added.
 - S.R.O. 669(I)/2026 and 1691(I)/2026 references removed (unverified).
 - New audit checks F8 (SRO 1125/669, social media 0.25%). Audit OPEN 0; gate 680/680.
+
+## Near-duplicates (9 Dec 2026)
+
+- 16 templated "Complete Guide" blocks removed (shared word for word; s.153 7-10% "adjustable", refund and "ACCA-certified" claims). FAQ schema questions from those blocks removed; 12 empty FAQPage scripts dropped.
+- Doctors and lawyers: new verified section (s.153(1)(b) 15%, minimum tax s.153(3)); old 7.5% "adjustable / refund" lines fixed; doctors slab table replaced by a link to the slab guide.
+- Five Lahore pages: shared deadline note and intro rewritten per page.
+- Tax content pairs above 15%: 20 -> 0 (excluding calculators/hubs that share the official slab table). Audit OPEN 0; gate 680/680.

@@ -2,7 +2,7 @@
 
 > Answers to the questions people most often ask Kamboh Associates, taken word for word from the FAQ sections of the pages linked under each heading. Tax content covers Pakistan (tax year 2026). Web development content covers Kamboh Associates Digital.
 
-Updated: 2026-12-08
+Updated: 2026-12-09
 Short index: https://kambohassociates.com/llms.txt
 
 Contact: WhatsApp or call +92 328 4675162, email info@kambohassociates.com, office at Shop No 34 Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore 54660, Pakistan. Monday to Saturday 9:00 AM to 6:00 PM, Friday 9:00 AM to 12:30 PM.
@@ -2606,12 +2606,6 @@ A: Rs 100,000 under Section 182A, in addition to the Section 182 late-filing pen
 URL: https://kambohassociates.com/fiverr-income-tax-pakistan
 Summary: Tax guide for Fiverr freelancers in Pakistan 2026. How to declare Fiverr income, NTN registration, 0.25% WHT, IT export exemption explained.
 
-Q: Do Pakistani freelancers have to pay tax on Fiverr/Upwork income?
-A: Yes. Income earned from Fiverr, Upwork, and other platforms by Pakistani residents is taxable in Pakistan. However, with IT export registration (PSEB), the tax rate can be as low as 0.25% of gross income received through banking channels. File your return and claim this reduced rate. Kamboh Associates handles freelancer tax filing starting at Rs.5,000.
-
-Q: What expenses can a freelancer deduct from tax in Pakistan?
-A: As a freelancer or self-employed professional in Pakistan, you can deduct: laptop and computer expenses, internet and mobile bills (business portion), software subscriptions, home office rent (proportionate), electricity bills (business portion), bank charges, and professional development courses. These deductions reduce your taxable income and thus your tax liability.
-
 ## Freelancer Wealth Statement Pakistan 2026 — FBR Guide
 URL: https://kambohassociates.com/freelancer-wealth-statement-guide
 Summary: How freelancers file wealth statement in Pakistan 2026. Declare foreign income, Payoneer/Wise balance, assets & liabilities on FBR IRIS. Expert guide.
@@ -2634,12 +2628,6 @@ A: Pehle ek tax consultant se milna chahiye. FBR ke paas 5 saal ka amendment win
 ## Software House Tax Pakistan 2026
 URL: https://kambohassociates.com/software-house-tax-pakistan
 Summary: Tax guide for software houses in Pakistan 2026. PSEB-registered IT exporters: 0.25% final tax under section 154A.
-
-Q: Do I need to register for sales tax if my business is online?
-A: Yes, if your annual turnover from goods exceeds Rs.10 million. For online businesses selling services within Pakistan, provincial service tax may apply (PRA for Punjab, SRB for Sindh, KPRA for KPK). However, if your business earns exclusively from foreign clients (exports), you are generally exempt from Pakistani sales tax on those transactions.
-
-Q: What is the minimum tax for a business in Pakistan?
-A: Under Section 113 of the Income Tax Ordinance, businesses must pay a minimum tax of 1.25% of gross turnover even if they show a loss. For distributors and dealers, the minimum tax rate is 0.5%. This means even if your company makes no profit, you still owe FBR a minimum amount based on total sales. Proper tax planning can help manage this obligation.
 
 ## Export Services Tax Exemption Pakistan 2026 — IT Guide
 URL: https://kambohassociates.com/export-services-tax-exemption-pakistan
@@ -2686,21 +2674,9 @@ A: Monthly Rs. 833,000+ ya saal mein Rs. 10 million+ income par sales tax regist
 URL: https://kambohassociates.com/shopify-seller-tax-pakistan
 Summary: Tax guide for Shopify sellers from Pakistan 2026. IT export income, NTN, 0.25% WHT, Payoneer declaration & FBR return filing for online sellers.
 
-Q: Do I need to register for sales tax if my business is online?
-A: Yes, if your annual turnover from goods exceeds Rs.10 million. For online businesses selling services within Pakistan, provincial service tax may apply (PRA for Punjab, SRB for Sindh, KPRA for KPK). However, if your business earns exclusively from foreign clients (exports), you are generally exempt from Pakistani sales tax on those transactions.
-
-Q: What is the minimum tax for a business in Pakistan?
-A: Under Section 113 of the Income Tax Ordinance, businesses must pay a minimum tax of 1.25% of gross turnover even if they show a loss. For distributors and dealers, the minimum tax rate is 0.5%. This means even if your company makes no profit, you still owe FBR a minimum amount based on total sales. Proper tax planning can help manage this obligation.
-
 ## Digital Marketing Agency Tax Pakistan 2026
 URL: https://kambohassociates.com/digital-marketing-agency-tax-pakistan
 Summary: Digital marketing agency tax guide 2026: income tax, withholding on client payments, sales tax registration and PSEB benefits for agencies.
-
-Q: Do I need to register for sales tax if my business is online?
-A: Yes, if your annual turnover from goods exceeds Rs.10 million. For online businesses selling services within Pakistan, provincial service tax may apply (PRA for Punjab, SRB for Sindh, KPRA for KPK). However, if your business earns exclusively from foreign clients (exports), you are generally exempt from Pakistani sales tax on those transactions.
-
-Q: What is the minimum tax for a business in Pakistan?
-A: Under Section 113 of the Income Tax Ordinance, businesses must pay a minimum tax of 1.25% of gross turnover even if they show a loss. For distributors and dealers, the minimum tax rate is 0.5%. This means even if your company makes no profit, you still owe FBR a minimum amount based on total sales. Proper tax planning can help manage this obligation.
 
 ## AI Business Tax Pakistan 2026 — IT Company Tax Guide
 URL: https://kambohassociates.com/ai-business-tax-pakistan
@@ -2747,12 +2723,6 @@ A: Haan, AWS, GCP, Azure, DigitalOcean — sab hosting costs legitimate business
 URL: https://kambohassociates.com/tiktok-creator-tax-pakistan
 Summary: Tax on TikTok creator income in Pakistan 2026. TikTok gifts & brand deals are taxable. File FBR return, get NTN, declare in wealth statement.
 
-Q: Do Pakistani freelancers have to pay tax on Fiverr/Upwork income?
-A: Yes. Income earned from Fiverr, Upwork, and other platforms by Pakistani residents is taxable in Pakistan. However, with IT export registration (PSEB), the tax rate can be as low as 0.25% of gross income received through banking channels. File your return and claim this reduced rate. Kamboh Associates handles freelancer tax filing starting at Rs.5,000.
-
-Q: What expenses can a freelancer deduct from tax in Pakistan?
-A: As a freelancer or self-employed professional in Pakistan, you can deduct: laptop and computer expenses, internet and mobile bills (business portion), software subscriptions, home office rent (proportionate), electricity bills (business portion), bank charges, and professional development courses. These deductions reduce your taxable income and thus your tax liability.
-
 ## Tax Filing for Doctors Pakistan 2026 — Complete FBR Guide
 URL: https://kambohassociates.com/tax-filing-doctors-pakistan
 Summary: Income tax filing guide for doctors in Pakistan 2026. Private practice income, hospital WHT, clinic expenses, NTN registration & FBR return steps.
@@ -2761,7 +2731,7 @@ Q: Do doctors need to file income tax in Pakistan?
 A: Yes. All doctors earning above Rs 600,000 annually must file an income tax return with FBR, regardless of whether they are salaried or in private practice. Non-filing leads to penalties and higher withholding tax rates on all transactions.
 
 Q: What tax rate applies to a doctor's private practice income?
-A: Private practice income is taxed under normal slab rates (0%–35%). Hospitals deduct 7.5% withholding tax on specialist fees, which is adjustable against total annual tax liability when you file your return.
+A: Private practice income is taxed at the non-salaried individual rates. Hospitals deduct 15% under section 153(1)(b) on fees of doctors working independently; it is a minimum tax (section 153(3)).
 
 Q: Can doctors deduct clinic expenses from taxable income?
 A: Yes. Doctors running a private clinic can deduct rent, staff salaries, medical equipment depreciation, utilities, and professional fee expenses as business costs — directly reducing taxable income.
@@ -2769,30 +2739,18 @@ A: Yes. Doctors running a private clinic can deduct rent, staff salaries, medica
 Q: When is the tax return deadline for doctors?
 A: The annual income tax return for individuals (including doctors) is due by September 30 each year for the preceding tax year (July 1 – June 30).
 
-Q: Do professionals need to register for sales tax in Pakistan?
-A: Most professional services (medical, legal, engineering, architectural) are subject to provincial service tax, not federal sales tax. In Punjab, register with PRA; in Sindh with SRB; in KPK with KPRA. Registration is required if your annual service revenue exceeds the provincial threshold (typically Rs.4-10 million). Kamboh Associates handles all provincial service tax registrations.
-
-Q: Can I run my professional practice as a company to save tax?
-A: Yes. Running your practice as a Private Limited Company can offer tax advantages at higher income levels because the 29% corporate tax rate can be lower than the 35% top marginal individual rate. However, there are additional compliance costs (annual SECP filings, audit requirements). Kamboh Associates can analyze your specific situation and recommend the optimal structure.
-
 ## Income Tax Filing for Lawyers & Advocates Pakistan 2026
 URL: https://kambohassociates.com/tax-filing-lawyers-pakistan
 Summary: Income tax guide for lawyers and advocates Pakistan 2026. Bar Council WHT deducted at source, legal fee income, deductible expenses & FBR return steps.
 
 Q: Do lawyers need to pay income tax in Pakistan?
-A: Yes. All lawyers earning above Rs 600,000 per year must file an income tax return with FBR. Legal fees, retainers, and court awards are all taxable income. Non-filers pay double withholding tax on all transactions.
+A: Yes. All lawyers earning above Rs 600,000 per year must file an income tax return with FBR. Legal fees, retainers, and court awards are all taxable income. Persons not on the Active Taxpayers List pay higher withholding rates under the Tenth Schedule.
 
 Q: What expenses can lawyers deduct from income tax?
 A: Lawyers can deduct chamber rent, staff salaries, bar council fees, law library subscriptions, unreimbursed court filing fees, vehicle expenses proportionate to professional use, and professional development costs.
 
 Q: Is there withholding tax on legal fees in Pakistan?
-A: Yes. Corporate clients deduct withholding tax at source when paying legal fees. This withholding tax is adjustable against the lawyer's total annual tax liability — not a final tax. Claim it as a credit in your return.
-
-Q: Do professionals need to register for sales tax in Pakistan?
-A: Most professional services (medical, legal, engineering, architectural) are subject to provincial service tax, not federal sales tax. In Punjab, register with PRA; in Sindh with SRB; in KPK with KPRA. Registration is required if your annual service revenue exceeds the provincial threshold (typically Rs.4-10 million). Kamboh Associates handles all provincial service tax registrations.
-
-Q: Can I run my professional practice as a company to save tax?
-A: Yes. Running your practice as a Private Limited Company can offer tax advantages at higher income levels because the 29% corporate tax rate can be lower than the 35% top marginal individual rate. However, there are additional compliance costs (annual SECP filings, audit requirements). Kamboh Associates can analyze your specific situation and recommend the optimal structure.
+A: Yes. Corporate clients deduct withholding tax at source when paying legal fees. The rate is 15% (section 153(1)(b), Finance Act 2026) and it is a minimum tax under section 153(3). Declare it in your return with the fee income.
 
 ## Tax Filing for Traders Pakistan 2026 — Business Tax Guide
 URL: https://kambohassociates.com/tax-filing-traders-pakistan
