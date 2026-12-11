@@ -247,6 +247,7 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Tax guides: Wealth statements and revision
 
+- [Wealth Statement for Overseas Pakistanis: Is It Required?](https://kambohassociates.com/blogs/wealth-statement-overseas-pakistanis-non-resident): Section 116(2) requires a wealth statement only from resident individuals. What non-residents must file, when FBR can still ask, and the 116A rules.
 - [Revise Your Wealth Statement Before a Visa Application](https://kambohassociates.com/blogs/wealth-statement-revision-before-visa-application-pakistan): Applying for a UK, Schengen or Canada visa? Which wealth statement errors to correct under section 116(3) first, the deadline, and why inflating cash backfires.
 - [Schengen Visa: Revising Your Wealth Statement First](https://kambohassociates.com/blogs/schengen-visa-wealth-statement-revision-pakistan): Schengen visa from Pakistan? How means of subsistence is judged under the Visa Code and Borders Code, and how to correct your FBR wealth statement to match.
 - [Canada Visitor Visa: Wealth Statement Revision Guide](https://kambohassociates.com/blogs/canada-visitor-visa-wealth-statement-revision-pakistan): Canada visitor visa from Pakistan: IRCC asks for 6 months of bank details. How to correct your FBR wealth statement under s.116(3) so balances agree.
@@ -278,6 +279,7 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Tax guides: Late filing, ATL and Form ATL-U
 
+- [FBR Notice 114(4): Reply Guide for Non-Filers (2026)](https://kambohassociates.com/blogs/fbr-notice-114-4-non-filer-return-reply-pakistan): An FBR notice under s.114(4) asks a non-filer to file the missing return within 30 days. Who gets it, how many years FBR can ask for, and how to reply.
 - [Cash Withdrawal Tax for Non-Filers in Pakistan 2026: 0.8%](https://kambohassociates.com/blogs/cash-withdrawal-tax-non-filer-pakistan-2026): Section 231AB: banks deduct 0.8% when a person off the ATL withdraws over Rs 50,000 cash in a day. Filers pay nothing. Rules, examples and recovery.
 - [FBR SIM Block for Non-Filers: Section 114B Explained (2026)](https://kambohassociates.com/blogs/fbr-sim-block-non-filers-section-114b): Section 114B lets FBR block SIMs, cut power and gas, and limit travel for people liable to file but not on the ATL. Conditions and how to restore.
 - [Default Surcharge FBR Section 205: Rate and Calculation 2026](https://kambohassociates.com/blogs/default-surcharge-fbr-section-205): Section 205 default surcharge: the higher of 12% or KIBOR plus 3% a year on unpaid tax, 12% on advance tax and withholding, with formula and examples.
@@ -301,12 +303,14 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Tax guides: Property tax
 
+- [FBR Property Valuation Table 2026: Find Your FBR Value](https://kambohassociates.com/blogs/fbr-property-valuation-table-2026-pakistan): How to read FBR's s.68 valuation tables for Lahore, Karachi, Rawalpindi and Peshawar, with real rows, and how the FBR value sets 236K, 236C and CGT.
 - [Tax on Property Sale Pakistan 2026 — CGT Rates & FBR Rules](https://kambohassociates.com/blogs/tax-on-property-sale-pakistan-2026): Tax on property sale in Pakistan 2026: 236C advance tax at 2.75% or 11.5%, capital gains rules by acquisition date, worked example and declaring the sale.
 - [Property Transfer Tax 2026-27 Pakistan — 236C & 236K New Rates Guide](https://kambohassociates.com/blogs/property-transfer-tax-2026-27-pakistan-236c-236k): Budget 2026-27 replaced property WHT slabs with flat ATL rates: 236K buyer 1.25% (was 1.5%-2.5%), 236C seller 2.75% (was 4.5%-5.5%). Examples inside.
 - [DHA Bahria Town Lahore Property Tax 2026 — 236C 236K Complete Guide](https://kambohassociates.com/blogs/dha-bahria-town-property-tax-lahore-2026): DHA Lahore aur Bahria Town property khareed ya bech rahe hain? 236C seller (2.75% filer) aur 236K buyer (1.25% filer) ka complete guide.
 
 ## Tax guides: Sole proprietors and businesses
 
+- [Convert Sole Proprietorship to Private Limited: Tax Steps](https://kambohassociates.com/blogs/convert-sole-proprietorship-to-private-limited-company-pakistan): Moving your business into a Pvt Ltd? The ITO treats the transfer of assets as a disposal at not less than market value. Steps, taxes and timing.
 - [Sole Proprietor in Pakistan: Complete Tax Guide (2026)](https://kambohassociates.com/blogs/sole-proprietor-complete-guide-pakistan): Every tax duty of a sole proprietor in Pakistan in one place: registration, sales tax, records, cash rules, withholding, advance tax, return and closing.
 - [Sole Proprietor Tax Return Pakistan 2026 - Complete Filing Guide](https://kambohassociates.com/blogs/sole-proprietor-tax-return-pakistan-2026): How a sole proprietor files an income tax return in Pakistan 2026: profit computation, records under section 174, separate business account and fees.
 - [Company Registration Cost in Pakistan — SECP Fees Explained](https://kambohassociates.com/blogs/company-registration-cost-pakistan-secp): Complete company registration cost breakdown for Pakistan 2026: SECP government fee, consultant service fee.
@@ -325,6 +329,12 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Other tax guides (Pakistan, tax year 2026)
 
+- [FBR Notice 120(3): Incomplete Return, How to Fix It](https://kambohassociates.com/blogs/fbr-notice-120-3-incomplete-return-pakistan): A s.120(3) notice says your return is incomplete. Miss its date and s.120(4) treats the return as never filed. What it covers and how to reply.
+- [FBR Demand Notice 137(2): Pay, Appeal or Instalments](https://kambohassociates.com/blogs/fbr-demand-notice-section-137-2-pakistan): A s.137(2) demand notice gives 30 days to pay tax under an FBR order. How to appeal, ask for instalments under s.137(4), and stop recovery.
+- [FBR Recovery Notice 138: Attachment, Arrest & Defences](https://kambohassociates.com/blogs/fbr-recovery-notice-section-138-pakistan): A s.138 notice is FBR's last call to pay before attachment and sale of property, a receiver or arrest. What the law allows and what to do now.
+- [FBR Bank Account Attachment Under Section 140: What to Do](https://kambohassociates.com/blogs/fbr-bank-account-attachment-section-140-pakistan): FBR used s.140 to take tax from your bank account? How s.140 notices work, the 10% appeal protection, limits on the amount, and how to respond.
+- [FBR Notice 161(1A): Withholding Tax Default Reply Guide](https://kambohassociates.com/blogs/fbr-notice-161-1a-withholding-default-pakistan): A s.161(1A) notice is your hearing before FBR makes you personally liable for tax not deducted or deposited. Defences, 12% surcharge rule, reply steps.
+- [FBR Penalty Notice 182(2): Reply Format and Defences](https://kambohassociates.com/blogs/fbr-penalty-notice-section-182-2-reply-pakistan): No FBR penalty is payable without a written order after a hearing under s.182(2). How to reply to the notice, what defences work, and a reply format.
 - [Adjustable vs Final Tax in Pakistan: The Difference Explained](https://kambohassociates.com/blogs/adjustable-vs-final-tax-pakistan): Adjustable tax is a credit against your yearly tax; final tax settles that income for good. Sections 168 and 169 explained with examples and how to claim.
 - [Zakat Deduction in Income Tax: Section 60 Explained (2026)](https://kambohassociates.com/blogs/zakat-deduction-income-tax-pakistan-section-60): Section 60: zakat paid under the Zakat and Ushr Ordinance reduces taxable income. Who can claim, the limits, final-tax income and the documents you need.
 - [Tax Avoidance vs Tax Evasion in Pakistan: Where the Line Is](https://kambohassociates.com/blogs/tax-avoidance-vs-tax-evasion-pakistan): Tax planning, avoidance schemes and evasion under Pakistani law: Section 109, the concealment penalty, Sections 192 and 192A, and safe ways to pay less.
