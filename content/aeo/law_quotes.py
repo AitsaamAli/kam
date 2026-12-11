@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GEO pass (9 Dec 2026): "What the law says" block after the Short answer on 18 guides.
+"""GEO pass (9 Dec 2026): "What the law says" block after the Short answer on 18 guides (+10 new guides, 11 Dec 2026).
 
 Why: the GEO study (Aggarwal et al., KDD 2024, arXiv 2311.09735) found quotations from
 credible sources, cited sources and statistics raise a page's visibility in generative
@@ -33,14 +33,24 @@ Q = {
  'blogs/partnership-firm-tax-pakistan.html': ('92(1)', 'An association of persons shall be liable to tax separately from the members of the association and where the association of persons has paid tax the amount received by a member of the association in the capacity as member out of the income of the association shall be exempt from tax'),
  'blogs/tax-on-inheritance-pakistan.html': ('79(1)(b)', 'no gain or loss shall be taken to arise on the disposal of an asset – ... (b) by reason of the transmission of the asset to an executor or beneficiary on the death of a person'),
  'blogs/double-taxation-treaty-pakistan.html': ('103(1)', 'Where a resident taxpayer derives foreign source income chargeable to tax under this Ordinance in respect of which the taxpayer has paid foreign income tax, the taxpayer shall be allowed a tax credit of an amount equal to the lesser of – (a) the foreign income tax paid; or (b) the Pakistan tax payable in respect of the income.'),
+ 'blogs/fbr-notice-114-4-non-filer-return-reply-pakistan.html': ('114(4)', 'Subject to sub-section (5), the Commissioner may, by notice in writing, require any person who, in the Commissioner’s opinion, is required to file a return of income under this section for a tax year or assessment year but who has failed to do so to furnish a return of income for that year within thirty days from the date of service of such notice or such longer or shorter period as may be specified in such notice or as the Commissioner may allow.', '11 December 2026'),
+ 'blogs/fbr-notice-120-3-incomplete-return-pakistan.html': ('120(3)', 'Where the return of income furnished is not complete, the Commissioner shall issue a notice to the taxpayer informing him of the deficiencies (other than incorrect amount of tax payable on taxable income, as specified in the return, or short payment of tax payable) and directing him to provide such information, particulars, statement or documents by such date specified in the notice.', '11 December 2026'),
+ 'blogs/fbr-demand-notice-section-137-2-pakistan.html': ('137(2)', 'Where any tax is payable under an assessment order or an amended assessment order or any other order issued by the Commissioner under this Ordinance, a notice shall be served upon the taxpayer in the prescribed form specifying the amount payable and thereupon the sum so specified shall be paid within thirty days from the date of service of the notice', '11 December 2026'),
+ 'blogs/fbr-recovery-notice-section-138-pakistan.html': ('138(2)', 'If the amount referred to in the notice issued under sub-section (1) is not paid within the time specified therein or within the further time, if any, allowed by the Commissioner, the Commissioner may proceed to recover from the taxpayer the said amount by one or more of the following modes', '11 December 2026'),
+ 'blogs/fbr-bank-account-attachment-section-140-pakistan.html': ('140(1)', 'For the purpose of recovering any tax due by a taxpayer, the Commissioner may, by notice, in writing, require any person – (a) owing or who may owe money to the taxpayer; or (b) holding or who may hold money for, or on account of the taxpayer; ... to pay to the Commissioner so much of the money as set out in the notice by the date set out in the notice', '11 December 2026'),
+ 'blogs/fbr-notice-161-1a-withholding-default-pakistan.html': ('161(1A)', 'No recovery under sub-section (1) shall be made unless the person referred to in sub-section (1) has been provided with an opportunity of being heard.', '11 December 2026'),
+ 'blogs/fbr-penalty-notice-section-182-2-reply-pakistan.html': ('182(2), proviso', 'Provided that where the taxpayer admits his default he may voluntarily pay the amount of penalty due under this section.', '11 December 2026'),
+ 'blogs/wealth-statement-overseas-pakistanis-non-resident.html': ('116(2)', 'Every resident taxpayer being an individual filing a return of income for any tax year shall furnish a wealth statement and wealth reconciliation statement for that year along with such return', '11 December 2026'),
+ 'blogs/fbr-property-valuation-table-2026-pakistan.html': ('68(4)', 'Notwithstanding anything contained in sub-sections (1) and (3), the Board may, from time to time, by notification in the official Gazette, determine the fair market value of immovable property of the area or areas as may be specified in the notification.', '11 December 2026'),
+ 'blogs/convert-sole-proprietorship-to-private-limited-company-pakistan.html': ('77(1)', 'The consideration received by a person on disposal of an asset shall be the total amount received by the person for the asset or the fair market value thereof, whichever is the higher, including the fair market value of any consideration received in kind determined at the time of disposal.', '11 December 2026'),
 }
 
-def block(sec, text):
+def block(sec, text, checked=CHECKED):
     return ('<figure class="ka-law" style="margin:0 0 24px;padding:14px 18px;border-left:4px solid #1e3a8a;background:#f8fafc;border-radius:8px">'
             '<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a;font-size:.9rem">What the law says</p>'
             f'<blockquote cite="{PDF}" style="margin:0;font-style:italic;color:#1E293B;line-height:1.7">“{html.escape(text, quote=False)}”</blockquote>'
             f'<figcaption style="margin-top:8px;font-size:.82rem;color:#475569">Income Tax Ordinance 2001, section {sec}, as amended up to 30 June 2026. '
-            f'Source: <a href="{PDF}" rel="noopener" target="_blank">FBR, Income Tax Ordinance PDF</a>. Checked {CHECKED}.</figcaption></figure>')
+            f'Source: <a href="{PDF}" rel="noopener" target="_blank">FBR, Income Tax Ordinance PDF</a>. Checked {checked}.</figcaption></figure>')
 
 def end_of_tldr(t, i):
     """index just after the tldr-box div closes (balanced div count)."""
@@ -55,7 +65,8 @@ def end_of_tldr(t, i):
 def main():
     os.chdir(ROOT)
     done = 0
-    for f, (sec, text) in Q.items():
+    for f, v in Q.items():
+        sec, text = v[0], v[1]
         t = open(f, encoding='utf-8').read()
         if 'class="ka-law"' in t:
             continue
@@ -65,7 +76,7 @@ def main():
             m = re.search(r'</h1>', t); k = m.end() if m else -1
         if k < 0:
             print('NO ANCHOR', f); continue
-        t = t[:k] + block(sec, text) + t[k:]
+        t = t[:k] + block(sec, text, *v[2:]) + t[k:]
         open(f, 'w', encoding='utf-8').write(t); done += 1
     print('law quotes added:', done)
 

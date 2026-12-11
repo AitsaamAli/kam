@@ -16,7 +16,7 @@
  {
   "check": "P2-html-over-200kb",
   "page": "/blogs",
-  "detail": "1270394",
+  "detail": "1279749",
   "status": "reviewed",
   "note": "/blogs is 1.27 MB raw / about 150 KB gzipped (index of every guide); the others are just over 200 KB. Under Googlebot's 15 MB limit; pagination would change URLs. Report only."
  },

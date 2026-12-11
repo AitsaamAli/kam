@@ -2,7 +2,7 @@
 
 > Answers to the questions people most often ask Kamboh Associates, taken word for word from the FAQ sections of the pages linked under each heading. Tax content covers Pakistan (tax year 2026). Web development content covers Kamboh Associates Digital.
 
-Updated: 2026-12-09
+Updated: 2026-12-11
 Short index: https://kambohassociates.com/llms.txt
 
 Contact: WhatsApp or call +92 328 4675162, email info@kambohassociates.com, office at Shop No 34 Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore 54660, Pakistan. Monday to Saturday 9:00 AM to 6:00 PM, Friday 9:00 AM to 12:30 PM.
@@ -756,6 +756,229 @@ A: Yes. Enter tax deducted by employers, banks and others to see the balance pay
 
 Q: Is the estimate final?
 A: No. Exempt income, separate-rule income and tax credits can change the result. Confirm figures in the return on IRIS.
+
+## FBR Notice 114(4): Reply Guide for Non-Filers (2026)
+URL: https://kambohassociates.com/blogs/fbr-notice-114-4-non-filer-return-reply-pakistan
+Summary: An FBR notice under s.114(4) asks a non-filer to file the missing return within 30 days. Who gets it, how many years FBR can ask for, and how to reply.
+
+Q: What is a 114(4) notice from FBR?
+A: A written notice under section 114(4) of the Income Tax Ordinance requiring a person who, in the Commissioner's opinion, had to file a return for a tax year but did not, to file it within thirty days of service.
+
+Q: How many days do I have to reply to a 114(4) notice?
+A: Thirty days from the date the notice is served, or any longer or shorter period stated in the notice or allowed by the Commissioner.
+
+Q: Can FBR ask for returns older than five years?
+A: Yes, in two cases under section 114(5): up to ten years if no return was filed for any of the last five years, and with no limit where the Commissioner records that you have foreign income or foreign assets.
+
+Q: I have an NTN but no income. Must I reply?
+A: Yes. Section 114(1)(b)(vii) requires anyone who has obtained an NTN to file, so a return (a nil return if that is the truth) is the cleanest answer.
+
+Q: What if I was not required to file for that year?
+A: Reply in writing for each year, showing why no clause of section 114(1) or 114(1A) applied, with supporting documents.
+
+Q: What happens if I ignore the notice?
+A: Section 121(1)(ab) lets the Commissioner make a best judgment assessment of your income and tax, and late filing consequences under sections 182 and 182A follow.
+
+Q: Will filing late put me on the Active Taxpayers List?
+A: Only after paying the section 182A surcharge (Rs 25,000 for an individual) or, for an individual, giving the six-month property undertaking under section 182A(3).
+
+## FBR Notice 120(3): Incomplete Return, How to Fix It
+URL: https://kambohassociates.com/blogs/fbr-notice-120-3-incomplete-return-pakistan
+Summary: A s.120(3) notice says your return is incomplete. Miss its date and s.120(4) treats the return as never filed. What it covers and how to reply.
+
+Q: What is a section 120(3) notice?
+A: A notice from the Commissioner that your filed return is incomplete, listing the deficiencies and the information, particulars, statements or documents to provide by a stated date.
+
+Q: What happens if I do not reply to a 120(3) notice?
+A: Under section 120(4) the return is treated as an invalid return, as if it had not been furnished, so you are treated as a non-filer for that year.
+
+Q: If I reply on time, is my return late?
+A: No. Section 120(5) treats a return as complete on the day it was originally furnished when the notice is fully complied with by the due date.
+
+Q: Can a 120(3) notice question my tax calculation?
+A: No. Section 120(3) excludes an incorrect amount of tax on the declared taxable income and short payment of tax; those are dealt with under other provisions.
+
+Q: Is there a time limit for issuing a 120(3) notice?
+A: Yes. Section 120(6) bars a notice after 180 days from the end of the financial year in which the return was furnished.
+
+Q: What makes a return complete?
+A: Meeting section 114(2): prescribed form and annexures, all particulars, signature, evidence of tax paid, the wealth statement under section 116 and, where required, the section 116A statement.
+
+## FBR Demand Notice 137(2): Pay, Appeal or Instalments
+URL: https://kambohassociates.com/blogs/fbr-demand-notice-section-137-2-pakistan
+Summary: A s.137(2) demand notice gives 30 days to pay tax under an FBR order. How to appeal, ask for instalments under s.137(4), and stop recovery.
+
+Q: What is a section 137(2) notice?
+A: The notice of demand served after an assessment, amended assessment or other order of the Commissioner, stating the tax payable within thirty days of service.
+
+Q: How long do I have to pay an FBR demand notice?
+A: Thirty days from the date the notice is served, unless the Commissioner grants more time or instalments under section 137(4).
+
+Q: Can I pay an FBR demand in instalments?
+A: Yes, if you apply in writing and show good cause under section 137(4). If you miss an instalment, the whole balance becomes payable at once.
+
+Q: Does an appeal stop the demand?
+A: Not automatically. Paying 10% of the tax due and appealing stops a section 140 notice until the Commissioner (Appeals) decides; a stay under section 128(1A) is also possible.
+
+Q: What is the deadline to appeal against a demand?
+A: Thirty days from service of the notice of demand relating to the assessment or penalty, under section 127(5)(a).
+
+Q: Does default surcharge stop if I get more time?
+A: No. Section 137(6) says an extension or instalments do not preclude default surcharge under section 205 from the due date.
+
+## FBR Recovery Notice 138: Attachment, Arrest & Defences
+URL: https://kambohassociates.com/blogs/fbr-recovery-notice-section-138-pakistan
+Summary: A s.138 notice is FBR's last call to pay before attachment and sale of property, a receiver or arrest. What the law allows and what to do now.
+
+Q: What is a section 138 notice from FBR?
+A: A notice in the prescribed form requiring a taxpayer to pay tax already due within the time stated, after which the Commissioner may start recovery action.
+
+Q: Can FBR arrest someone for unpaid tax?
+A: Section 138(2)(c) allows arrest and detention in prison for a period not exceeding six months if the amount in the notice is not paid.
+
+Q: Can FBR sell my property for unpaid tax?
+A: Yes. Section 138(2)(a) allows attachment and sale of movable or immovable property, and section 138A allows recovery as arrears of land revenue through the District Officer (Revenue).
+
+Q: How much time does a 138 notice give?
+A: The time specified in the notice itself; the law sets no fixed period. The Commissioner may allow further time.
+
+Q: Are directors liable for a company's tax?
+A: For a private company, yes: under section 139 non-employed directors and shareholders with 10% or more of paid-up capital are jointly and severally liable for tax the company cannot pay.
+
+Q: Can I still pay in instalments at this stage?
+A: You can apply under section 137(4) with good cause; the Commissioner may allow instalments or more time, but default surcharge continues.
+
+## FBR Bank Account Attachment Under Section 140: What to Do
+URL: https://kambohassociates.com/blogs/fbr-bank-account-attachment-section-140-pakistan
+Summary: FBR used s.140 to take tax from your bank account? How s.140 notices work, the 10% appeal protection, limits on the amount, and how to respond.
+
+Q: Can FBR take money from my bank account without telling me?
+A: Section 140 lets the Commissioner send the notice directly to your bank; it is addressed to the bank, which must pay FBR up to the tax due.
+
+Q: How much can FBR take under section 140?
+A: No more than the tax due, and no more than the money held or owed. For a series of payments such as salary, an amount out of each payment can be specified.
+
+Q: How do I stop a section 140 notice?
+A: Pay or settle the demand, or file an appeal under section 127 and pay 10% of the tax due under that order; no section 140 notice can then issue until the Commissioner (Appeals) decides.
+
+Q: Can FBR send a notice to my customers?
+A: Yes. Section 140(1)(a) covers anyone who owes or may owe you money, but the payment date cannot be earlier than when the money becomes payable to you.
+
+Q: What if my bank ignores the FBR notice?
+A: Section 140(5) applies sections 160 to 163, so a bank or other payer that does not comply can be held personally liable for the amount.
+
+Q: Is a section 140 attachment the same as non-filer restrictions?
+A: No. Section 140 recovers tax already due under a return or order; non-filer restrictions come from not being on the Active Taxpayers List.
+
+## FBR Notice 161(1A): Withholding Tax Default Reply Guide
+URL: https://kambohassociates.com/blogs/fbr-notice-161-1a-withholding-default-pakistan
+Summary: A s.161(1A) notice is your hearing before FBR makes you personally liable for tax not deducted or deposited. Defences, 12% surcharge rule, reply steps.
+
+Q: What is a 161(1A) notice?
+A: A notice giving a person an opportunity of being heard before the Commissioner orders them to pay, personally, withholding tax they failed to collect, deduct or deposit.
+
+Q: Can FBR recover withholding tax without a hearing?
+A: No. Section 161(1A) says no recovery under section 161(1) can be made unless the person has been given an opportunity of being heard.
+
+Q: What if the payee has already paid the tax?
+A: Under section 161(1B), no recovery is made from the payer; the payer pays default surcharge at 12% a year from the date of the failure to the date the tax was paid.
+
+Q: Can I recover the tax from the person I paid?
+A: Yes. Section 161(2) entitles a person made liable for a failed deduction or collection to recover the tax from the person from whom it should have been deducted or collected.
+
+Q: Can I appeal a section 161 order?
+A: Yes. Section 127(1) allows an appeal to the Commissioner (Appeals) against an order under section 161(1) holding a person personally liable.
+
+Q: Does a 161 order also affect my expenses?
+A: It can. Section 162(2) preserves the disallowance of a deduction for the expense to which the withholding failure relates, as provided in the Ordinance.
+
+## FBR Penalty Notice 182(2): Reply Format and Defences
+URL: https://kambohassociates.com/blogs/fbr-penalty-notice-section-182-2-reply-pakistan
+Summary: No FBR penalty is payable without a written order after a hearing under s.182(2). How to reply to the notice, what defences work, and a reply format.
+
+Q: What is a section 182(2) notice?
+A: The notice that gives a person an opportunity of being heard before a written order imposing a penalty under section 182 is passed.
+
+Q: Is a penalty payable as soon as the notice arrives?
+A: No. Section 182(2) says no penalty is payable unless a written order is passed by the Commissioner, Commissioner (Appeals) or Appellate Tribunal after a hearing.
+
+Q: Can I pay the penalty without contesting it?
+A: Yes. The proviso to section 182(2) allows a taxpayer who admits the default to pay the penalty voluntarily.
+
+Q: Does FBR have to prove I meant to default?
+A: No. The Explanation added by the Finance Act 2021 says establishing mens rea is not necessary for a penalty under section 182.
+
+Q: What if the tax behind the penalty is reduced in appeal?
+A: Section 182(4) reduces the penalty accordingly when the tax on which it is based is reduced by any order.
+
+Q: How long do I have to appeal a penalty order?
+A: Thirty days from service of the notice of demand for the penalty, under section 127(5)(a).
+
+## Wealth Statement for Overseas Pakistanis: Is It Required?
+URL: https://kambohassociates.com/blogs/wealth-statement-overseas-pakistanis-non-resident
+Summary: Section 116(2) requires a wealth statement only from resident individuals. What non-residents must file, when FBR can still ask, and the 116A rules.
+
+Q: Do overseas Pakistanis have to file a wealth statement?
+A: Only if they are resident for the tax year under section 82, or if the Commissioner serves a notice under section 116(1). Section 116(2) applies to resident individuals filing a return.
+
+Q: Can FBR ask a non-resident for a wealth statement?
+A: Yes. Section 116(1) lets the Commissioner require any individual, by written notice, to furnish a wealth statement by a stated date.
+
+Q: Can a Pakistani living abroad still be resident?
+A: Yes. Under section 82(d) a citizen who is not present in any other country for more than 182 days in the tax year, or is not a resident taxpayer of any other country, is resident.
+
+Q: What is the 116A foreign income and assets statement?
+A: A statement required from resident individuals with foreign income of at least US$10,000 or foreign assets of at least US$100,000, listing foreign assets, liabilities and transfers.
+
+Q: Must a non-resident attach a wealth statement to the return?
+A: Not under section 116(2). Section 114(2)(e) requires the wealth statement only as required under section 116.
+
+Q: Are my spouse's assets included?
+A: Only if the spouse is dependent, according to the Explanation added to section 116(1)(b) by the Finance Act 2024.
+
+## FBR Property Valuation Table 2026: Find Your FBR Value
+URL: https://kambohassociates.com/blogs/fbr-property-valuation-table-2026-pakistan
+Summary: How to read FBR's s.68 valuation tables for Lahore, Karachi, Rawalpindi and Peshawar, with real rows, and how the FBR value sets 236K, 236C and CGT.
+
+Q: How do I find the FBR value of my property?
+A: Open FBR's valuation notification for your city, find your town, scheme or road, take the residential or commercial value in the table's unit, and multiply by your area.
+
+Q: Is 236K charged on the FBR value or the price?
+A: On the value of the property, which under section 68(6) cannot be less than the FBR fair market value; if the price is higher, the higher figure is used.
+
+Q: Is 236C charged on the sale price?
+A: On the consideration received, which section 68(6) says cannot be less than the FBR fair market value.
+
+Q: What if my area is not in FBR's table?
+A: Section 68(5) applies the value fixed for stamp duty by the District Officer (Revenue) or the provincial or other authority.
+
+Q: Does the FBR value apply to capital gains tax?
+A: Yes. Component A of the capital gains formula in section 37(2) cannot be less than the fair market value under section 68(4) or (5).
+
+Q: Which notifications are current for Lahore and Karachi?
+A: Lahore S.R.O. 1722(I)/2024 (DHA rows 1330-1363 amended by S.R.O. 876(I)/2026) and Karachi S.R.O. 1724(I)/2024 (notes added by S.R.O. 144(I)/2025).
+
+## Convert Sole Proprietorship to Private Limited: Tax Steps
+URL: https://kambohassociates.com/blogs/convert-sole-proprietorship-to-private-limited-company-pakistan
+Summary: Moving your business into a Pvt Ltd? The ITO treats the transfer of assets as a disposal at not less than market value. Steps, taxes and timing.
+
+Q: Can a sole proprietorship be converted into a private limited company?
+A: Not directly. You incorporate a new company with SECP and transfer the business to it; for tax purposes the company is a separate person under section 80.
+
+Q: Is transferring business assets to my company taxable?
+A: Yes. Section 75(1) treats the transfer as a disposal, and section 77(1) values it at the higher of the amount received or fair market value.
+
+Q: Is there rollover relief when moving assets to a company?
+A: No. Section 79 lists the disposals on which no gain or loss arises, and a sole proprietor's transfer of assets to a company is not among them.
+
+Q: Does the company need its own NTN?
+A: Yes. It is a separate person and must file a return every year under section 114(1)(a).
+
+Q: Will my company have to deduct withholding tax?
+A: Yes. Section 153(7) makes every company a prescribed person; an individual becomes one only with turnover of Rs 100 million or more.
+
+Q: Can I keep my property and lease it to the company?
+A: Yes. Keeping property in your name and leasing it under a written lease avoids a disposal; you then declare the rent as your income.
 
 ## S.R.O. 1439(I)/2026: What Changed for DNFBPs in Pakistan
 URL: https://kambohassociates.com/blogs/sro-1439-2026-dnfbp-regulations-amendment-pakistan
