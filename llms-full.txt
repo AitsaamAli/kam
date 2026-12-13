@@ -757,6 +757,137 @@ A: Yes. Enter tax deducted by employers, banks and others to see the balance pay
 Q: Is the estimate final?
 A: No. Exempt income, separate-rule income and tax credits can change the result. Confirm figures in the return on IRIS.
 
+## Remote Job for a Foreign Company: Tax in Pakistan
+URL: https://kambohassociates.com/blogs/remote-job-foreign-company-tax-pakistan
+Summary: Salaried remotely by a foreign company while living in Pakistan? Why it is Pakistan-source salary (s.101), who pays the tax, and how to file the return.
+
+Q: Is a salary from a foreign company taxable in Pakistan if I work from home here?
+A: Yes. Section 101(1)(a) makes salary Pakistan-source income where it is received from employment exercised in Pakistan, wherever it is paid. It is taxed at the salary slab rates.
+
+Q: Is my remote salary taxed at 1% like freelancers?
+A: Not if you are an employee. Section 154A covers export of services; salary under an employment is taxed under section 12 at the slab rates. A contractor who invoices for services falls under section 154A instead.
+
+Q: My employer does not deduct any tax. Is that wrong?
+A: A foreign employer with no Pakistani payroll is not running a section 149 deduction in practice. The tax is still due and you pay it yourself, with the return or as advance tax where section 147 applies.
+
+Q: Can I claim credit for tax my employer's country withheld?
+A: Not under section 103, which gives credit only on foreign-source income. Salary for work done in Pakistan is Pakistan-source. Recover it abroad or check the relevant tax treaty.
+
+Q: Do I need to show my foreign salary account in the wealth statement?
+A: Yes. The wealth statement covers assets including foreign assets, so balances held abroad are declared alongside Pakistani accounts.
+
+Q: What if my bank deducted tax under section 154A on my salary?
+A: Keep the bank's tax certificate. Tax deducted under Division III is credited against the tax on your taxable income under section 168(2) when you file.
+
+Q: Am I resident if I spend part of the year abroad?
+A: Under section 82 you are resident with 183 days in Pakistan, or as a citizen if you are not in another country for more than 182 days or are not a resident taxpayer of any other country.
+
+Q: What does it cost to file a remote employee's return?
+A: Our published fee for a freelancer or remote-work return with remittance disclosure is Rs 5,000. FBR's own tax is paid to FBR separately.
+
+## Section 154A Final Tax: Conditions and Opting Out
+URL: https://kambohassociates.com/blogs/section-154a-final-tax-conditions-opt-out-freelancers
+Summary: The 0.25% or 1% your bank deducts is final only if four s.154A(2) conditions are met. What they are, what happens if one fails, and opting out each year.
+
+Q: Is the tax my bank deducts on freelance income always final?
+A: No. Section 154A(2) makes it final only if the return is filed, withholding statements and sales tax returns are filed where required, and no foreign tax credit is claimed.
+
+Q: What happens if I miss a section 154A condition?
+A: Section 154A(3) takes the income out of final taxation. It is taxed normally on profit at the individual rates, and the bank's deduction is credited under section 168(2).
+
+Q: How do I opt out of final taxation under section 154A?
+A: The option is exercised every year at the time of filing the return under section 114, by declaring the income under normal taxation for that year.
+
+Q: Does opting out one year bind me in later years?
+A: No. The proviso to section 154A(3) requires the option to be exercised every year, so each return is a fresh choice.
+
+Q: Is the 154A deduction minimum tax if I opt out?
+A: The old sub-section (5) that made it minimum tax was omitted by the Finance Act 2024. In the Ordinance as amended to 30 June 2026 the deduction is a credit under section 168(2).
+
+Q: Do PSEB-registered IT exporters need to file sales tax returns to keep final tax?
+A: No. The proviso to section 154A(2)(c) says the sales tax return condition does not apply to exporters in section 154A(1)(a).
+
+Q: Can I claim credit for tax a foreign platform withheld?
+A: Not under final taxation (condition (d)), and usually not under normal taxation either, because a resident freelancer's income from a business in Pakistan is Pakistan-source and section 103 covers foreign-source income.
+
+Q: What does it cost to file a freelancer return with the right option?
+A: Our published fee is Rs 5,000 for a freelancer return with remittance disclosure; a withholding tax statement is Rs 3,000 a month if you need one.
+
+## Freelancer Buying Property or a Car: Source of Funds
+URL: https://kambohassociates.com/blogs/freelancer-property-car-purchase-source-of-funds-pakistan
+Summary: Freelancer buying property or a car? How s.111 tests the source of funds, the Rs 5m s.111(4) limit, the s.111(4A) imputable income rule and the papers to keep.
+
+Q: Can FBR question how a freelancer paid for a plot or house?
+A: Yes. Section 111(1) lets the Commissioner treat an investment as income where its source is not satisfactorily explained.
+
+Q: Does section 111(4) protect all my foreign freelance payments?
+A: No. It covers foreign exchange remitted through normal banking channels and encashed by a scheduled bank, up to Rs 5 million in a tax year, and only with the bank's certificate.
+
+Q: What is imputable income for a freelancer?
+A: Section 2(28A) defines it as the income that would have produced the same tax had the amount not been under final tax. Section 111(4A) limits final-tax income to that figure when explaining a purchase, unless audited accounts support more.
+
+Q: Do I need audited accounts to buy property from freelance income?
+A: Only if you want to rely on final-tax income above its imputable income. Section 111(4A) then requires the excess to be attributed to that business with accounts audited by a chartered accountant.
+
+Q: What tax do I pay when buying property as a freelancer on the ATL?
+A: Section 236K collects 1.25% of fair market value from a buyer on the ATL. It is higher off the list under the Tenth Schedule.
+
+Q: Is money received in a relative's account a problem?
+A: It is the hardest to explain. Proceeds should arrive in your own account so that the bank certificates and wealth statement match.
+
+Q: Can I fix an old wealth statement before buying?
+A: Section 116(3) allows a revised wealth statement with reasons and a revised reconciliation before a section 122(9) notice for that year.
+
+## Freelancer Hiring a Team: Withholding Tax Duties
+URL: https://kambohassociates.com/blogs/freelancer-hiring-team-pakistan-withholding-tax
+Summary: Hiring staff or sub-contractors as a freelancer? When you must deduct tax (ss.149, 153), when you become a prescribed person, and the statements to file.
+
+Q: Does a freelancer have to deduct tax from employees' salaries?
+A: Yes, where the salary is taxable. Section 149(1) applies to every person responsible for paying salary, and an individual who engages and pays an employee is an employer under section 2(21).
+
+Q: Do I deduct tax when I pay a Pakistani freelancer for a job?
+A: Only if you are a prescribed person under section 153(7). For an individual that means turnover of Rs 100 million or more in any preceding tax year.
+
+Q: What happens if I do not deduct the tax?
+A: Section 161(1) makes you personally liable for the tax that should have been deducted, after an opportunity of being heard under section 161(1A).
+
+Q: Can missing a withholding statement affect my own 0.25% or 1% tax?
+A: Yes. Section 154A(2)(b) makes final taxation depend on filing required withholding statements. Missing one moves your proceeds to normal taxation under section 154A(3).
+
+Q: Is there tax to deduct from a staff member earning Rs 45,000 a month?
+A: No. Rs 540,000 a year is below the Rs 600,000 threshold in the tax year 2027 salary slabs.
+
+Q: What does it cost to file withholding statements?
+A: Our published fee for a withholding tax statement is Rs 3,000 a month.
+
+Q: Should team members be employees or contractors?
+A: It depends on the real arrangement. A fixed or ascertainable salary for a position is employment under section 2(22); task-based work for several clients points to a contractor.
+
+## Is Freelance Income Foreign Income? Source Rules
+URL: https://kambohassociates.com/blogs/freelance-income-pakistan-source-or-foreign-income
+Summary: Foreign clients do not make freelance income foreign. Pakistan-source rules (s.101), what it means for s.116A and foreign tax, and moving abroad.
+
+Q: Is income from foreign clients 'foreign income' for a freelancer in Pakistan?
+A: No. Section 101(2) makes a resident's business income Pakistan-source when the business is carried on in Pakistan. Working from Pakistan for foreign clients is a business carried on in Pakistan.
+
+Q: Do I need to file the section 116A statement because I earn over US$10,000 from abroad?
+A: Not on that ground, because Pakistan-source freelance income is not foreign income. But section 116A also applies with foreign assets of US$100,000 or more, and foreign wallet or bank balances count.
+
+Q: Can I claim credit for tax a foreign platform deducted?
+A: No. Section 103 gives credit only on foreign-source income, and section 154A(2)(d) bars foreign tax credit under final taxation.
+
+Q: Is profit on my Payoneer or foreign bank balance foreign income?
+A: Profit earned on a balance held abroad is generally foreign-source income, taxable for a resident under section 11(5).
+
+Q: If I move abroad, do I still pay tax in Pakistan on freelancing?
+A: As a non-resident you are taxed only on Pakistan-source income (s.11(6)). Business income of a non-resident is Pakistan-source mainly where attributable to a permanent establishment in Pakistan (s.101(3)).
+
+Q: How is residence decided in the year I move?
+A: Section 82 uses 183 days in Pakistan, and for citizens whether you were in another country for more than 182 days or are a resident taxpayer of another country, for the whole tax year from 1 July to 30 June.
+
+Q: What does it cost to file a freelancer return?
+A: Our published fee for a freelancer return with remittance disclosure is Rs 5,000; an overseas Pakistani return is Rs 6,000.
+
 ## Business Removed From Your FBR IRIS Profile? What to Do
 URL: https://kambohassociates.com/blogs/business-removed-from-fbr-iris-profile-sole-proprietor
 Summary: Your sole proprietorship is missing from your IRIS registration. What the Income Tax Rules allow FBR to change, what still applies to you, and how to fix it.

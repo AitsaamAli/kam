@@ -306,6 +306,7 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Tax guides: Property tax
 
+- [Freelancer Buying Property or a Car: Source of Funds](https://kambohassociates.com/blogs/freelancer-property-car-purchase-source-of-funds-pakistan): Freelancer buying property or a car? How s.111 tests the source of funds, the Rs 5m s.111(4) limit, the s.111(4A) imputable income rule and the papers to keep.
 - [Advance Tax on Sales to Distributors & Retailers (236G/236H)](https://kambohassociates.com/blogs/sole-proprietor-distributor-retailer-advance-tax-236g-236h-pakistan): Distributors pay 0.1% (fertiliser 0.7%) under 236G and retailers 0.5% under 236H on purchases. Who collects, how to claim it, and a distributor's duties.
 - [FBR Property Valuation Table 2026: Find Your FBR Value](https://kambohassociates.com/blogs/fbr-property-valuation-table-2026-pakistan): How to read FBR's s.68 valuation tables for Lahore, Karachi, Rawalpindi and Peshawar, with real rows, and how the FBR value sets 236K, 236C and CGT.
 - [Tax on Property Sale Pakistan 2026 — CGT Rates & FBR Rules](https://kambohassociates.com/blogs/tax-on-property-sale-pakistan-2026): Tax on property sale in Pakistan 2026: 236C advance tax at 2.75% or 11.5%, capital gains rules by acquisition date, worked example and declaring the sale.
@@ -314,6 +315,7 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Tax guides: Sole proprietors and businesses
 
+- [Remote Job for a Foreign Company: Tax in Pakistan](https://kambohassociates.com/blogs/remote-job-foreign-company-tax-pakistan): Salaried remotely by a foreign company while living in Pakistan? Why it is Pakistan-source salary (s.101), who pays the tax, and how to file the return.
 - [Business Removed From Your FBR IRIS Profile? What to Do](https://kambohassociates.com/blogs/business-removed-from-fbr-iris-profile-sole-proprietor): Your sole proprietorship is missing from your IRIS registration. What the Income Tax Rules allow FBR to change, what still applies to you, and how to fix it.
 - [Restore a Removed Business on IRIS: Rule 82 Modification](https://kambohassociates.com/blogs/restore-removed-business-iris-modification-registration-rule-82): Put your sole proprietorship back on your FBR registration: rule 82(1) modification, the particulars needed, evidence, the Commissioner's decision, next steps.
 - [Business Missing From Your NTN: Effects on Trade and Banks](https://kambohassociates.com/blogs/business-missing-from-ntn-profile-effects-pakistan): What a business missing from your FBR registration affects: NTN on invoices, s.153 deductions, commercial electricity, bank loans and LCs, and what stays.
@@ -363,6 +365,9 @@ A: Shop No 34, Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore. Mon
 
 ## Other tax guides (Pakistan, tax year 2026)
 
+- [Section 154A Final Tax: Conditions and Opting Out](https://kambohassociates.com/blogs/section-154a-final-tax-conditions-opt-out-freelancers): The 0.25% or 1% your bank deducts is final only if four s.154A(2) conditions are met. What they are, what happens if one fails, and opting out each year.
+- [Freelancer Hiring a Team: Withholding Tax Duties](https://kambohassociates.com/blogs/freelancer-hiring-team-pakistan-withholding-tax): Hiring staff or sub-contractors as a freelancer? When you must deduct tax (ss.149, 153), when you become a prescribed person, and the statements to file.
+- [Is Freelance Income Foreign Income? Source Rules](https://kambohassociates.com/blogs/freelance-income-pakistan-source-or-foreign-income): Foreign clients do not make freelance income foreign. Pakistan-source rules (s.101), what it means for s.116A and foreign tax, and moving abroad.
 - [FBR Changed Your Registration Without a Hearing (Rule 82)](https://kambohassociates.com/blogs/fbr-registration-modified-without-hearing-rule-82-pakistan): Rule 82 lets the Commissioner change a registration only after inquiry and a hearing. How to get the order, object, and go to the Chief Commissioner or FTO.
 - [FBR Notice 120(3): Incomplete Return, How to Fix It](https://kambohassociates.com/blogs/fbr-notice-120-3-incomplete-return-pakistan): A s.120(3) notice says your return is incomplete. Miss its date and s.120(4) treats the return as never filed. What it covers and how to reply.
 - [FBR Demand Notice 137(2): Pay, Appeal or Instalments](https://kambohassociates.com/blogs/fbr-demand-notice-section-137-2-pakistan): A s.137(2) demand notice gives 30 days to pay tax under an FBR order. How to appeal, ask for instalments under s.137(4), and stop recovery.
