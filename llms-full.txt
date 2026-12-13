@@ -757,6 +757,422 @@ A: Yes. Enter tax deducted by employers, banks and others to see the balance pay
 Q: Is the estimate final?
 A: No. Exempt income, separate-rule income and tax credits can change the result. Confirm figures in the return on IRIS.
 
+## Business Loss Carry Forward for Sole Proprietors (s.57)
+URL: https://kambohassociates.com/blogs/sole-proprietor-business-loss-carry-forward-pakistan
+Summary: How a sole proprietor's business loss is set off and carried forward under sections 56 and 57: six years, oldest first, and depreciation with no time limit.
+
+Q: Can I set my business loss against my salary?
+A: No. Section 56(1) allows set-off against other heads of income for the same year 'except income under the head salary'. Salary tax deducted by your employer stays final for the year.
+
+Q: Can a business loss reduce tax on my rental income?
+A: Not from tax year 2026 onward. The Finance Act 2025 added a proviso to section 56(1): 'the adjustment of business loss shall not be allowed against income from property for the tax year.'
+
+Q: How many years can a sole proprietor carry forward a business loss?
+A: Six tax years after the year the loss was first computed, under section 57(2). The oldest loss is used first. Unabsorbed depreciation has no such limit.
+
+Q: Is the depreciation part of my loss lost after six years?
+A: No. Section 57(4) carries unabsorbed depreciation, initial allowance and amortisation forward 'until completely set off', against 50% of later business income or 100% if taxable income is under Rs 10 million.
+
+Q: I did not file a return in the loss year. Can I still carry the loss?
+A: The loss carried forward is the one in your assessment. File the return for that year (with the late-filing penalty under section 182) so the loss is on record before you claim it.
+
+Q: Does a loss get me a refund of electricity bill tax?
+A: Not for the minimum tax part. Section 235(4)(a) makes tax on commercial bills up to Rs 360,000 a year minimum tax with no refund. Only adjustable taxes above the tax due are refundable.
+
+## Bad Debts Deduction for Sole Proprietors in Pakistan (s.29)
+URL: https://kambohassociates.com/blogs/sole-proprietor-bad-debts-written-off-pakistan
+Summary: When unpaid customer invoices become a tax deduction: section 29's three conditions, the write-off, evidence FBR expects, and tax on later recoveries.
+
+Q: Can I claim a bad debt if I keep my books on cash basis?
+A: No. Section 29(1)(a) requires the debt to have been included in your business income earlier. On cash basis income arises only when received, so an unpaid invoice was never taxed and there is nothing to deduct.
+
+Q: Can I claim a provision for doubtful debts?
+A: Not as a bad debt. Section 29 requires a specific debt written off in the accounts, and section 21(i) bars amounts carried to a reserve. Claim each irrecoverable debt individually.
+
+Q: Do I need to go to court before writing off a debt?
+A: No. The law asks for reasonable grounds to believe the debt is irrecoverable. Reminders, a legal notice, bounced cheques or proof the debtor closed down can be enough, depending on the amount.
+
+Q: A customer paid five years after I wrote the debt off. Is it taxable?
+A: Yes, to the extent it exceeds the part of the debt that was never deducted. Under section 29(3)(a) that excess is business income of the year you receive it.
+
+Q: Can I write off a debt in one year and claim it next year?
+A: No. Condition (b) requires the write-off in the accounts of the tax year in which the deduction is claimed. Make the entry before closing the year's books.
+
+## Closing Stock Valuation for Sole Proprietors (Section 35)
+URL: https://kambohassociates.com/blogs/sole-proprietor-closing-stock-valuation-pakistan
+Summary: Section 35 for shops and traders: cost of goods sold formula, closing stock at lower of cost or NRV, FIFO or average, and goods the owner takes home.
+
+Q: How should a shopkeeper value closing stock for FBR?
+A: At the lower of cost or net realisable value under section 35(4). Most goods stay at cost; damaged, expired or out-of-season goods are written down to what they will fetch, less selling costs.
+
+Q: Can I change from FIFO to average cost?
+A: Only with the Commissioner's written permission and on any conditions set, under section 35(6). Apply before the year in which you want to change.
+
+Q: I started my shop with goods I already owned. What is my opening stock?
+A: Their fair market value on the day you put them into the business, under section 35(2)(b) and (3). List and value them on the opening day.
+
+Q: Are shares I hold counted as stock-in-trade?
+A: No. The section 35(7) definition of stock-in-trade 'does not include stocks or shares'. Share gains are dealt with under the capital gains rules.
+
+Q: Do I have to record goods I take home from my shop?
+A: Yes. Section 75(3) treats applying a business asset, including stock, to personal use as a disposal, and section 77(3) values it at fair market value. Record it as a sale to yourself.
+
+## Cash or Accrual Accounting for Sole Proprietors in Pakistan
+URL: https://kambohassociates.com/blogs/sole-proprietor-cash-vs-accrual-accounting-pakistan
+Summary: A sole proprietor may use cash or accrual accounting under section 32. How each works, which suits your business, and how to change with FBR approval.
+
+Q: Can a sole proprietor use cash basis accounting in Pakistan?
+A: Yes. Section 32(2) requires companies to use accrual accounting but allows other persons, including individuals in business, to use cash or accrual, unless the Board prescribes otherwise for their class.
+
+Q: When is a credit sale taxable on accrual basis?
+A: When you become entitled to receive it, even if payment is postponed or in instalments, under section 34(2). Goods delivered in June on credit are income of that tax year.
+
+Q: Can I switch from cash to accrual this year?
+A: Only with the Commissioner's written approval under section 32(4), and with section 32(5) adjustments so that no item is omitted or counted twice.
+
+Q: Which method gives lower tax?
+A: Neither over time. The method changes timing, not the total. Choose the one that reflects your business; switching to delay tax needs approval and adjustments.
+
+Q: Is my method stated anywhere in the return?
+A: Your accounts should state it, and every return must follow it consistently. A notice under section 122 often starts with figures that only make sense on a different basis.
+
+## Pre-Commencement Expenses for a New Business (s.25)
+URL: https://kambohassociates.com/blogs/sole-proprietor-pre-commencement-expenses-pakistan
+Summary: Money spent before a business opens is deductible under section 25 at 20% a year over five years. What qualifies, what does not, and how to claim it.
+
+Q: Can I deduct expenses I paid before my shop opened?
+A: Yes, if they were incurred wholly and exclusively for the business. Section 25 treats them as pre-commencement expenditure, deducted at 20% a year over five tax years, not all in the first year.
+
+Q: What rate applies to pre-commencement expenditure?
+A: 20% on a straight-line basis, under section 25(2) and Part III of the Third Schedule. The total deduction can never exceed the amount spent.
+
+Q: Is the cost of a plot for my business pre-commencement expenditure?
+A: No. Section 25(5) excludes 'any expenditure which is incurred in acquiring land'. Land is not depreciable either.
+
+Q: Is machinery bought before opening a section 25 cost?
+A: No. Machinery, furniture and vehicles are depreciated under section 22 (with initial allowance on new plant under section 23), so section 25(5) excludes them.
+
+Q: When does the five-year write-off start?
+A: From the tax year the business commences. We use the date the business opened to customers or began commercial production, and keep evidence of that date.
+
+## Software, Franchise & Trademark Costs: Section 24 Guide
+URL: https://kambohassociates.com/blogs/sole-proprietor-intangibles-software-franchise-pakistan
+Summary: How a sole proprietor writes off software licences, franchise fees and trademarks under section 24: useful life, the 15-year rule and disposal.
+
+Q: Can I deduct a franchise fee in the year I pay it?
+A: No. A franchise lasting more than one year is an intangible under section 24. Divide the fee by the franchise term in whole years and deduct that amount each year, pro-rated by days in the first year.
+
+Q: What useful life applies to software with no expiry date?
+A: Fifteen years, under section 24(4), unless you can show a shorter ascertainable life. Keep evidence such as the vendor's support end date.
+
+Q: Are monthly software subscriptions intangibles?
+A: No. They buy a benefit of a year or less, so they are ordinary business expenses in the year they relate to. A lump sum for several years is spread under section 24.
+
+Q: Is the goodwill of my own business an intangible I can amortise?
+A: No. Section 24(11) excludes 'self-generated goodwill' from the definition of intangible.
+
+Q: I paid part of a Rs 2 million licence in cash. Does it matter?
+A: Yes. Section 75A bars buying assets worth more than Rs 1 million except through a bank or digital means, and section 75A(3) denies the section 24 allowance if you do.
+
+## Business Loan Markup Deduction for Sole Proprietors (s.28)
+URL: https://kambohassociates.com/blogs/sole-proprietor-business-loan-markup-deduction-pakistan
+Summary: Section 28: markup on a business loan or running finance is deductible to the extent used in the business. Islamic finance, leasing and family loans.
+
+Q: Is markup on a business loan tax deductible for a sole proprietor?
+A: Yes, under section 28(1)(a), to the extent the loan proceeds or benefit were used for the business. Principal repayments are not deductible.
+
+Q: I used part of my running finance for my house. What happens?
+A: Markup on the part used for personal purposes is not deductible. Section 67 requires a reasonable apportionment, and section 21(h) bars personal expenditure.
+
+Q: Is musharaka profit paid to an Islamic bank deductible?
+A: Yes. Section 28(1)(h) allows the bank's share of profits under a musharaka. With diminishing musharaka, section 22 treats the asset as wholly owned by you for depreciation.
+
+Q: Can my father lend me cash to start my business?
+A: He can lend, but section 39(3) taxes a loan received other than by crossed cheque, banking channel or digital means from an NTN holder as your income. Have it transferred from his bank account, and he should hold an NTN.
+
+Q: Is there a limit on lease rentals for a business car?
+A: Yes. For a passenger vehicle not plying for hire, section 28(1)(b) counts principal only up to Rs 2.5 million in working out the deductible lease rentals.
+
+## Income Tax on Shop Electricity Bills: Section 235 Guide
+URL: https://kambohassociates.com/blogs/sole-proprietor-commercial-electricity-bill-tax-section-235-pakistan
+Summary: The income tax on a shop or factory electricity bill: 10% up to Rs 20,000, then Rs 1,950 + 12% (commercial) or 5% (industrial), and what is minimum tax.
+
+Q: How is income tax on a commercial electricity bill calculated?
+A: On the gross bill including sales tax: nil up to Rs 500, 10% up to Rs 20,000, and Rs 1,950 plus 12% of the amount above Rs 20,000. Industrial consumers pay 5% instead of 12% above Rs 20,000.
+
+Q: Can I get a refund of the tax on my shop's electricity bill?
+A: For a sole proprietor, tax on bills up to Rs 360,000 a year is minimum tax with no refund under section 235(4)(a). Tax on monthly bills above Rs 30,000 is adjustable and can be refunded if it exceeds your tax liability.
+
+Q: Is the electricity tax counted against my income tax?
+A: Yes. Claim it in your return. If your tax on income is higher, the electricity tax counts towards it; if lower, the minimum tax part still stands.
+
+Q: Can I stop the tax being charged on my bill?
+A: Only with a certificate from the Commissioner under section 235(3): your income is exempt, you have discharged advance tax under section 147, or your entire income is under final or minimum tax regimes.
+
+Q: Do I need an NTN for a new commercial meter?
+A: Yes. Section 181AA bars processing a commercial or industrial electricity or gas connection unless the applicant is registered under section 181.
+
+## Advance Tax on Sales to Distributors & Retailers (236G/236H)
+URL: https://kambohassociates.com/blogs/sole-proprietor-distributor-retailer-advance-tax-236g-236h-pakistan
+Summary: Distributors pay 0.1% (fertiliser 0.7%) under 236G and retailers 0.5% under 236H on purchases. Who collects, how to claim it, and a distributor's duties.
+
+Q: What is the 236H tax on my purchase invoice?
+A: Advance income tax of 0.5% of the gross sale, collected by a manufacturer, distributor, dealer, wholesaler or commercial importer when selling to a retailer. It is a credit against your income tax for that year.
+
+Q: What rate applies under section 236G?
+A: 0.1% on sales to distributors, dealers and wholesalers, 0.7% for fertiliser, or 0.25% for fertiliser where the buyer is on both the income tax and sales tax Active Taxpayers Lists. Off-ATL buyers pay more under the Tenth Schedule.
+
+Q: Does 236H still apply only to certain sectors?
+A: No. The Finance Act 2024 omitted the list of sectors from sections 236G and 236H, so they apply to sales of goods generally.
+
+Q: I am a distributor. Must I collect 0.5% from shops I supply?
+A: Yes. Section 236H makes distributors, dealers and wholesalers collectors when selling to retailers. You must deposit the tax and file withholding statements.
+
+Q: Do I collect 236H when I sell to ordinary customers?
+A: No. Section 236H(1) applies at the time of sale to retailers. Sales by a shop to its end consumers are outside it.
+
+Q: Is the 236H tax a final tax?
+A: No. Section 236H(2) allows it as a credit in computing the retailer's tax for the year it was collected.
+
+## Best Judgment Assessment for Sole Proprietors (Section 121)
+URL: https://kambohassociates.com/blogs/sole-proprietor-best-judgment-assessment-section-121-pakistan
+Summary: When a sole proprietor ignores a return notice or cannot produce records, section 121 lets FBR estimate income. Triggers, time limits, benchmark ratios, appeal.
+
+Q: What is a best judgment assessment?
+A: An assessment the Commissioner makes under section 121 from available information when you do not file a return after a notice, do not file a wealth statement, or do not produce your records.
+
+Q: Can FBR use industry ratios to estimate my profit?
+A: Yes. Section 121(1A) allows the Commissioner to use sectoral benchmark ratios prescribed by the Board, such as gross profit, net profit or wastage ratios.
+
+Q: I filed my return but could not produce books in the audit. Does section 121 apply?
+A: It can. Clause (d) covers failure to produce the accounts and records required under section 174 to the Commissioner or an auditor under section 177.
+
+Q: How long does FBR have to make a best judgment assessment?
+A: Six years after the end of the tax year, under section 121(3), or two years from the end of the year of the notice where the notice covers an older year under the proviso to section 114(5).
+
+Q: How long do I have to appeal?
+A: Thirty days from service of the notice of demand, under section 127(5)(a). A late appeal needs an application showing reasonable cause.
+
+## Home and Business Mixed Expenses: Sole Proprietor Guide
+URL: https://kambohassociates.com/blogs/sole-proprietor-home-shop-mixed-use-expenses-pakistan
+Summary: A shop under the house, a car used for both, one phone: how a sole proprietor splits mixed expenses under section 67 and what FBR accepts as a reasonable basis.
+
+Q: Can I deduct my whole house electricity bill if my shop is on the ground floor?
+A: No. Section 67 requires the bill to be split on a reasonable basis, such as floor area adjusted for equipment, and section 21(h) bars the personal share. A separate commercial meter is the cleanest answer.
+
+Q: How do I claim a car used for business and family?
+A: Claim the business share of depreciation and running costs, using a logbook of business and total kilometres. Section 22(3) restricts depreciation to the fair proportional part.
+
+Q: Can I pay rent to myself for my own house used as an office?
+A: No. A sole proprietor and the business are the same person, so there is no rent to deduct. Claim the business share of running costs and depreciation on the building portion instead.
+
+Q: What if I take my shop's laptop home permanently?
+A: Section 75(3) treats it as a disposal at fair market value (section 77(3)). Any amount above written-down value is business income for that year.
+
+Q: Does FBR prescribe a fixed percentage for home business costs?
+A: Section 67(2) allows the Board to make apportionment rules. Where none apply, the test is a reasonable basis reflecting the relative nature and size of each use, documented and applied consistently.
+
+## Selling Your Sole Proprietorship: Tax on Each Asset
+URL: https://kambohassociates.com/blogs/sole-proprietor-selling-business-assets-tax-pakistan
+Summary: Selling a sole proprietorship is a sale of its assets. How stock, equipment, vehicles, intangibles and property are taxed, and why the price must be split.
+
+Q: How is the sale of a sole proprietorship taxed in Pakistan?
+A: As a sale of each asset. Stock is business income, depreciable assets give business income or a deduction against written-down value under section 22(8), intangibles under section 24(8), and property under the property rules.
+
+Q: We agreed one lump-sum price. How is it split?
+A: Under section 77(5), a single price for several assets is apportioned by their fair market values. Agree and document the split in the sale agreement.
+
+Q: Can I sell the business to my brother cheaply to save tax?
+A: No. Section 77(1) takes the higher of the price and fair market value, and section 78 deems fair market value for both sides in non-arm's length transactions.
+
+Q: Is the gain on my shop building business income?
+A: Only up to the depreciation claimed: section 22(13)(d) treats sale proceeds above cost as cost. Land and gains above cost fall under the capital gains rules for immovable property, with section 236C advance tax.
+
+Q: Do I need to cancel my NTN after selling?
+A: No. For an individual the NTN is the CNIC. Remove the business from your profile and file the return for the year of sale.
+
+## Passing a Sole Proprietorship to Your Children: Tax Rules
+URL: https://kambohassociates.com/blogs/sole-proprietor-transfer-business-to-children-pakistan
+Summary: Gifting business assets to a child or leaving them on death: no gain under section 79, the child takes your cost, and the heir's duties under s.87.
+
+Q: Is there income tax when I gift my business assets to my son?
+A: No gain or loss arises under section 79(1)(c) on a gift to a relative as defined in section 85(5). Your son takes the assets at your cost and with the same character under section 79(3).
+
+Q: Can I gift the shop to my wife so its profit is taxed in her name?
+A: Not effectively. Section 90(4) treats income from assets transferred to a spouse or minor child as the transferor's income, unless the transfer was for adequate consideration or under an agreement to live apart.
+
+Q: What if I sell my shop's stock to my daughter at a low price?
+A: A sale between relatives is a non-arm's length transaction. Section 78 treats you as receiving fair market value, and her cost is that value.
+
+Q: My father died. Who pays his pending income tax?
+A: His legal representative, under section 87, from the estate and only up to what the estate can meet. The tax is a first charge on the estate, and pending proceedings continue against the representative.
+
+Q: Can I keep running my late father's shop on his NTN?
+A: No. Register the business under your own CNIC on IRIS and file your own returns. His return is filed up to the date of death by the legal representative.
+
+Q: Is a cash gift to my son for the business taxed?
+A: It can be. Section 39(3) treats a gift received other than through a crossed cheque, banking channel or digital means from an NTN holder as the recipient's income. Transfer it bank to bank.
+
+## Business Vehicle Tax Deduction for Sole Proprietors
+URL: https://kambohassociates.com/blogs/sole-proprietor-business-vehicle-tax-deduction-pakistan
+Summary: A car or van used in a sole proprietorship: 15% depreciation, Rs 7.5m cost cap, Rs 2.5m lease cap, no initial allowance, private-use split and pay-by-bank rule.
+
+Q: What depreciation rate applies to a business car in Pakistan?
+A: 15% a year on the written-down value, under Part I of the Third Schedule, which covers motor vehicles of all types.
+
+Q: Is there a limit on the cost of a car I can depreciate?
+A: Yes. For a passenger transport vehicle not plying for hire, section 22(13)(a) caps cost at Rs 7.5 million. Goods vehicles and vehicles plying for hire are not capped.
+
+Q: Can I claim initial allowance on my delivery van?
+A: No. Section 23(5)(a) excludes road transport vehicles from initial allowance unless they ply for hire.
+
+Q: Is leasing better than buying for tax?
+A: For an expensive car, usually not: section 28(1)(b) counts passenger vehicle lease principal only up to Rs 2.5 million, against Rs 7.5 million for a purchased car.
+
+Q: The car is registered in my wife's name. Can I claim it?
+A: Section 22 allows depreciation on the person's own depreciable assets, so a car owned by your wife is not your depreciable asset. Fuel and running costs you pay wholly for business trips can still be claimed, with records.
+
+Q: I bought my van in cash. Can I still depreciate it?
+A: Not if it was worth more than Rs 1 million. Section 75A(3)(a) denies allowances under sections 22 to 25 for assets bought other than through a bank or digital means.
+
+## Long-Term Contracts for Sole Proprietor Contractors (s.36)
+URL: https://kambohassociates.com/blogs/sole-proprietor-long-term-contracts-section-36-pakistan
+Summary: Contracts spanning 30 June: how section 36 spreads income by percentage of completion, the six-month exclusion, and tax deducted under section 153.
+
+Q: What is a long-term contract for income tax in Pakistan?
+A: Under section 36(3), a contract for manufacture, installation or construction, or related services, not completed in the tax year work began, other than one estimated at the start to finish within six months.
+
+Q: How is the percentage of completion measured?
+A: By comparing costs incurred to the year end with the total costs estimated when the contract began, under section 36(2).
+
+Q: Does section 36 apply if I keep cash-basis books?
+A: No. Section 36(1) applies to persons accounting on an accrual basis. On cash basis, income arises when received under section 33.
+
+Q: Is tax deducted on a mobilisation advance?
+A: Yes. Section 153(1) covers payments 'in full or part including a payment by way of advance', so tax is deducted when the advance is paid.
+
+Q: Is retention money taxed when it is released?
+A: Under the percentage of completion method, retention is part of contract revenue as work progresses. Tax under section 153 is deducted when the retention is paid, so the credit may fall in a later year.
+
+Q: Is contract withholding tax final for a sole proprietor?
+A: It is minimum tax under section 153(3) on the receipts it was deducted from. If normal tax is higher, the higher amount is payable.
+
+## 3% Advance Tax for PRA, SRB, KPRA Registrants (s.147A)
+URL: https://kambohassociates.com/blogs/sole-proprietor-provincial-sales-tax-advance-tax-147a-pakistan
+Summary: A PRA, SRB, KPRA or BRA registered business off the ATL on 30 June pays 3% of declared turnover monthly as advance income tax. How to avoid and adjust it.
+
+Q: What is section 147A advance tax?
+A: Adjustable advance income tax of 3% of the turnover a provincial sales tax registered person declares to the provincial revenue authority, paid monthly when the provincial return is due.
+
+Q: Who is exempt from section 147A?
+A: Anyone whose name was on the Active Taxpayers List on 30 June of the previous tax year, under section 147A(8).
+
+Q: Is the 3% under section 147A a final tax?
+A: No. It is adjustable: a credit against the year's income tax, counted for section 147 instalments, and refundable under section 170 if it exceeds the tax due.
+
+Q: I registered with PRA this year. Does 147A apply to me?
+A: It applies if you were not on the Active Taxpayers List on 30 June of the previous tax year. A new business that has never filed an income tax return is usually in that position.
+
+Q: Does section 147A apply to SRB and KPRA registered businesses too?
+A: Yes. It applies to every provincial sales tax registered person, whether registered with PRA, SRB, KPRA or BRA, unless the ATL exception in section 147A(8) applies.
+
+Q: What turnover is the 3% charged on?
+A: The turnover declared before the provincial revenue authority, that is, the turnover in your monthly provincial sales tax return.
+
+Q: Is section 147A paid to PRA or FBR?
+A: To FBR. It is federal income tax, even though it is measured on the turnover you declare to the province.
+
+## Speculation Business Income and Losses (Sections 19, 58)
+URL: https://kambohassociates.com/blogs/sole-proprietor-speculation-business-loss-pakistan
+Summary: Section 19 treats trading in contracts settled without delivery as a separate speculation business. Hedging exceptions, and ring-fenced losses.
+
+Q: What is a speculation business under Pakistan's income tax law?
+A: A business in which contracts for the purchase and sale of any commodity, including stocks and shares, are settled otherwise than by actual delivery or transfer, under section 19(2).
+
+Q: Is hedging my stock with futures a speculation business?
+A: Not if it is a contract to guard against price changes for fulfilling your actual delivery contracts. Section 19(2)(a) excludes such hedges by manufacturers and merchants.
+
+Q: Can a speculation loss reduce tax on my shop's profit?
+A: No. Section 58(1) allows it to be set off only against speculation income. It can be carried forward for six years against speculation income.
+
+Q: Are profits from cash-settled commodity contracts taxable?
+A: Yes. They are income of a speculation business, computed separately under section 19 and taxed with your other income at normal rates.
+
+Q: Can I deduct broker commission on my speculation trades?
+A: Yes, against speculation income. Section 19(1)(b) applies the deduction rules separately to the speculation business, so its own costs are deducted from its own income.
+
+Q: Is buying and selling shares with delivery a speculation business?
+A: No. Where shares are actually transferred, the activity is not within the section 19(2) definition; gains fall under the capital gains rules.
+
+## Tax Deducted on Your Supplies of Goods (s.153(1)(a))
+URL: https://kambohassociates.com/blogs/sole-proprietor-supply-of-goods-withholding-153-pakistan
+Summary: Companies and other prescribed persons deduct 5.5% from payments to sole proprietor suppliers of goods. Threshold, minimum tax and claiming it.
+
+Q: What rate of tax do companies deduct when paying a sole proprietor for goods?
+A: 5.5% of the gross amount including sales tax, under section 153(1)(a) and the First Schedule. The rate is higher if you are not on the Active Taxpayers List.
+
+Q: Is there a minimum payment before tax is deducted on goods?
+A: Yes. Section 153(1)(a) excludes payments where the total to you is less than Rs 75,000 in a financial year.
+
+Q: Can I get the tax deducted on my supplies refunded if I make a loss?
+A: Generally no. For a sole proprietor, tax deducted on supply of goods is minimum tax under section 153(3), so it stands even if your normal tax is lower.
+
+Q: Can I get a reduced-rate certificate for goods supplies?
+A: Section 153(4) reduced rates apply only where the deduction is not minimum tax. For a sole proprietor supplier of goods it is minimum tax, so this route is generally not available.
+
+Q: Will a small shop deduct tax when it buys from me?
+A: Only if it is a prescribed person under section 153(7), for example an individual with turnover of Rs 100 million or more in a preceding tax year. Most small shops are not.
+
+Q: When does my own business have to start deducting tax from suppliers?
+A: When your turnover reaches Rs 100 million in any tax year, you become a prescribed person under section 153(7)(i) and must deduct from payments to your suppliers from then on.
+
+## Unpaid Supplier Bills After Three Years: Section 34(5)
+URL: https://kambohassociates.com/blogs/sole-proprietor-unpaid-supplier-bills-section-34-pakistan
+Summary: Expenses deducted but unpaid three years after the tax year become income under section 34(5); waivers are taxed under 34(5A). How to manage old creditors.
+
+Q: What does section 34(5) of the Income Tax Ordinance do?
+A: It taxes, as business income, any deducted expense whose liability is still unpaid three years after the end of the tax year in which the deduction was allowed. The amount is taxed in the first tax year after the three years.
+
+Q: If I pay the old bill later, do I get the deduction back?
+A: Yes. Section 34(6) allows a deduction for the amount paid in the tax year in which you pay it.
+
+Q: A supplier waived part of my bill. Is that taxable?
+A: Yes. Section 34(5A) taxes the value of a benefit from a trading liability, such as a waiver, in the tax year you receive it.
+
+Q: Does section 34(5) apply if I keep cash-basis books?
+A: In practice no, because on cash basis expenses are deducted only when paid, so there is no unpaid deducted liability.
+
+Q: Does the three-year rule apply if I keep my books on a cash basis?
+A: In practice no. A cash-basis person deducts expenditure only when it is paid under section 33, so there is no unpaid deducted liability for section 34(5) to add back.
+
+Q: Does section 34(5) apply to loans I owe?
+A: No. It applies to liabilities for expenditure you deducted, such as purchases and expenses. Loan principal was never deducted, so it is outside the rule.
+
+Q: A bill is disputed. Does the three-year rule still apply?
+A: Yes. Section 34(5) has no exception for disputes. If the bill is later settled and paid, the payment is deducted in that year under section 34(6).
+
+Q: Can FBR question old creditors in my wealth statement?
+A: Yes. A liability that cannot be supported can lead to an addition under section 111 as an unexplained credit, quite apart from section 34(5).
+
+## Paying Salary to Family in a Sole Proprietorship (Pakistan)
+URL: https://kambohassociates.com/blogs/sole-proprietor-family-members-salary-pakistan
+Summary: Salaries to family members working in your business are deductible if the work is real and the pay fair. Bank payment above Rs 32,000, withholding and s.108.
+
+Q: Can a sole proprietor pay himself a salary and deduct it?
+A: No. The owner and the business are the same person, so money taken out is drawings, not salary. It is added back if shown as an expense.
+
+Q: Is salary paid to my wife deductible?
+A: Yes, if she genuinely works in the business and the pay is reasonable for the work. It must meet section 20 and section 21(h), and be paid through the bank if above Rs 32,000 a month.
+
+Q: What happens if I pay a family member's salary in cash?
+A: Under section 21(m), a salary above Rs 32,000 a month paid other than by crossed cheque, bank transfer or digital means is disallowed.
+
+Q: Do I need to deduct tax from my son's salary?
+A: Yes, if it exceeds the taxable limit for salaried individuals (above Rs 600,000 a year for tax year 2027). Deduct under section 149, deposit and file statements, or section 21(c) can disallow it.
+
+Q: Can FBR reduce a salary I pay to a relative?
+A: Yes. Relatives can be associates under section 85, and section 108 lets the Commissioner adjust transactions between associates to an arm's length position.
+
 ## Sole Proprietorship Registration in Karachi 2026: NTN & SRB
 URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-karachi
 Summary: Start a sole proprietorship in Karachi: NTN on IRIS, when SRB applies, FBR values for shops in Saddar, Jodia Bazar, SITE and Korangi, and RTO-I or RTO-II.

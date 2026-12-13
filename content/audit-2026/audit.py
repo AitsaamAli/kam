@@ -26,6 +26,7 @@ REVIEWED = {
  ("F8-it-export-wrong-section-153", "/blogs/tax-for-youtube-content-creators-pakistan-2026"): "corrected to s.154A; the remaining 'Section 153' is the next table row (local brand deal, 10% WHT).",
  ("F9-it-export-0.25-without-pseb-condition", "/blogs/pos-integration-fbr-pakistan"): "0.25% here is the s.113 minimum tax for integrated Tier-1 FMCG retailers (Div IX), not the s.154A IT export rate.",
  ("F9-it-export-0.25-without-pseb-condition", "/blogs/kamboh-associates-reviews-pakistan-tax-consultant"): "0.25% appears only inside client testimonials; owner rule: keep testimonial text.",
+ ("F9-it-export-0.25-without-pseb-condition", "/blogs/sole-proprietor-distributor-retailer-advance-tax-236g-236h-pakistan"): "0.25% here is the s.236G rate on fertiliser sales to a buyer on both the income tax and sales tax ATLs (First Schedule Part IV Div XIV), not the s.154A IT export rate.",
  ("F6-author-credential-claim", "*"): "regex hit the article titles ('chartered accountant'); the byline reads 'By Aitsaam Ali, Author' only.",
  ("T3-title-over-65-chars", "*"): "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only.",
  ("X1-insecure-http-reference", "*"): "all are http://www.srb.gos.pk/ (Sindh Revenue Board). Checked 8 Dec 2026: SRB's https certificate chain fails verification and http does not redirect to https, so the official http URL is kept.",
