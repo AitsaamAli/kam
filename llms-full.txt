@@ -2,7 +2,7 @@
 
 > Answers to the questions people most often ask Kamboh Associates, taken word for word from the FAQ sections of the pages linked under each heading. Tax content covers Pakistan (tax year 2026). Web development content covers Kamboh Associates Digital.
 
-Updated: 2026-12-11
+Updated: 2026-12-13
 Short index: https://kambohassociates.com/llms.txt
 
 Contact: WhatsApp or call +92 328 4675162, email info@kambohassociates.com, office at Shop No 34 Rizwan Block Market, opposite Rizwan Park, Awan Town, Lahore 54660, Pakistan. Monday to Saturday 9:00 AM to 6:00 PM, Friday 9:00 AM to 12:30 PM.
@@ -756,6 +756,154 @@ A: Yes. Enter tax deducted by employers, banks and others to see the balance pay
 
 Q: Is the estimate final?
 A: No. Exempt income, separate-rule income and tax credits can change the result. Confirm figures in the return on IRIS.
+
+## Sole Proprietorship Registration in Karachi 2026: NTN & SRB
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-karachi
+Summary: Start a sole proprietorship in Karachi: NTN on IRIS, when SRB applies, FBR values for shops in Saddar, Jodia Bazar, SITE and Korangi, and RTO-I or RTO-II.
+
+Q: Do I have to visit an FBR office in Karachi to register a sole proprietorship?
+A: No. Registration under section 181 is filed on IRIS with your CNIC, and FBR assigns your file to RTO-I or RTO-II Karachi. Visits are needed only if the office asks for something in person.
+
+Q: Do I need SRB registration for a shop selling goods?
+A: Not for selling goods as such: sales tax on goods is federal. SRB collects sales tax on services in Sindh, so the question arises if your business provides a service that Sindh taxes.
+
+Q: What is the FBR value of a shop on Shahrah-e-Faisal?
+A: S.R.O. 1724(I)/2024 values commercial built-up property on Shahrah-e-Faisal (S.No. 217) at Rs 12,000 per square foot of covered area, and a commercial open plot at Rs 20,000 per square foot.
+
+Q: I sell on a marketplace from home in Karachi. Must I register?
+A: Yes. Section 181(1) covers persons selling digitally ordered goods or services through an online marketplace or courier, and section 181(1A) bars marketplaces and couriers from serving vendors not registered.
+
+Q: What does it cost to register with Kamboh Associates?
+A: Sole proprietorship registration (trade name, NTN and bank account letter) is Rs 5,000 on our pricing page; NTN alone is Rs 2,000. SRB work has a fixed fee confirmed before work starts.
+
+## Sole Proprietorship Registration Islamabad 2026: NTN & ICT
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-islamabad
+Summary: Register a sole proprietorship in Islamabad: NTN on IRIS, when the ICT Tax on Services Ordinance applies, and FBR's 2026 values for Blue Area and G-9 Markaz.
+
+Q: Is there a provincial authority for services tax in Islamabad?
+A: No. Services rendered in Islamabad Capital Territory are taxed under the ICT (Tax on Services) Ordinance 2001, which FBR administers; section 3(3) applies the Sales Tax Act 1990 rules on registration.
+
+Q: Does a beauty parlour in Islamabad have to register for ICT sales tax?
+A: Item 8 of Table-1 covers beauty parlours and clinics, but excludes those with annual turnover not above Rs 3.6 million or without air-conditioning. Check both tests before deciding.
+
+Q: I export software services from Islamabad. Is ICT sales tax charged?
+A: Section 3(1A) of the ICT Ordinance charges export of services at zero per cent. Income tax on the export receipts falls under section 154A of the Income Tax Ordinance.
+
+Q: What is the FBR value of a Blue Area shop in 2026?
+A: S.R.O. 644(I)/2026 values a ground floor shop on Jinnah Avenue, Blue Area, at Rs 100,000 per square foot and on Fazal-e-Haq Road at Rs 50,000; New Blue Area ground floor is Rs 105,000.
+
+Q: Where is RTO Islamabad?
+A: Plot No. 20, Street No. 31, Service Road Mauve Area, G-9/1, Islamabad (051-9106387), according to FBR's field office directory. Registration and returns are filed on IRIS.
+
+Q: What does registration cost with Kamboh Associates?
+A: Sole proprietorship registration is Rs 5,000, NTN alone Rs 2,000 and STRN Rs 3,000, as published on our pricing page.
+
+## Sole Proprietorship Registration Rawalpindi 2026: NTN & PRA
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-rawalpindi
+Summary: Register a business in Rawalpindi: NTN on IRIS, PRA for Punjab services (free at PRA), RTO Rawalpindi on Mayo Road, and FBR values for Saddar and Murree Road.
+
+Q: Where is RTO Rawalpindi?
+A: FBR's field office directory gives the Regional Tax Office Rawalpindi at 12 Mayo Road, Rawalpindi, phone 051-9270405 and 051-9271106.
+
+Q: My office is in Rawalpindi but my clients are in Islamabad. Which services law applies?
+A: Registration follows your place of business: a Rawalpindi office registers with PRA under Punjab law. Services rendered in Islamabad fall under the ICT Ordinance, so get advice if you work from both.
+
+Q: Does PRA charge a fee for registration?
+A: No. Rule 15 of the Punjab Sales Tax on Services (Registration) Rules 2012 makes registration free. Our fee for doing the PRA registration is Rs 5,000, published on our pricing page.
+
+Q: What is the FBR value per square foot in Saddar, Rawalpindi?
+A: S.R.O. 1728(I)/2024 gives Sadarabazar (main), off road, Rs 35,418.2 per square foot for commercial property (S.No. 5656) and Rs 9,994.0 for residential (S.No. 5658).
+
+Q: I already have an NTN as a salaried person. What changes when I open a shop in Rawalpindi?
+A: You keep the same CNIC-based NTN and add a business profile on IRIS. The annual return then includes business income and a wealth statement showing the capital you put into the shop.
+
+Q: Do I need DNFBP registration as a Rawalpindi estate agent?
+A: Yes. Real estate agents are DNFBPs, and S.R.O. 1497(I)/2026 places RTO Rawalpindi's DNFBPs under the Director (DNFBPs), Islamabad.
+
+## Sole Proprietorship Registration Faisalabad 2026: NTN & PRA
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-faisalabad
+Summary: Register a business in Faisalabad: NTN on IRIS, PRA for services, RTO Faisalabad, the Rs 100m turnover rule and FBR values for Katchery and Rail Bazar.
+
+Q: Where is RTO Faisalabad?
+A: FBR's field office directory gives Regional Tax Office Faisalabad opposite Allied Hospital, Jail Road, Faisalabad (041-9210386-91, 041-9210115, 041-9210397).
+
+Q: What is FBR's value for a shop in Rail Bazar, Faisalabad?
+A: S.R.O. 1688(I)/2024 values commercial built-up property on Main Rail Bazar (S.No. 46630) at Rs 32,960,250 per marla and a commercial open plot at Rs 32,447,250.
+
+Q: I have two shops in Faisalabad. Do I need two PRA registrations?
+A: Not if billing or accounting is centralised in Punjab. Rule 2(2) of PRA's Registration Rules 2012 allows one registration with both places listed.
+
+Q: When does a sole proprietor have to deduct withholding tax?
+A: Under section 153(7)(i)(i), an individual with turnover of Rs 100 million or more in any of the preceding tax years is a prescribed person who must deduct tax on payments for goods, services and contracts.
+
+Q: I already file a return as an employee. Do I register again for my Faisalabad shop?
+A: No. Your CNIC is already your NTN under section 181(4). Log in to IRIS with the same account and add a business profile with the trade name, activity and shop address; the next return then includes the business income.
+
+Q: Do cloth traders in Faisalabad need PRA registration?
+A: Not for selling cloth: PRA taxes services, not goods. A trader who also provides a taxable service, such as commission agency or transport, should check that service against the Punjab Act.
+
+Q: Did the 2026 amendment change the bazaar values?
+A: S.R.O. 651(I)/2026 substituted values for a list of other serial numbers; the Clock Tower bazaar rows quoted here are not among them.
+
+## Sole Proprietorship Registration Peshawar 2026: NTN & KPRA
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-peshawar
+Summary: Register a business in Peshawar: NTN on IRIS, the KP Sales Tax on Services Act 2022 rules (15-day deadline), RTO Peshawar and FBR values per marla by area.
+
+Q: When must a Peshawar service business apply for KP registration?
+A: Section 29(6) of the KP Sales Tax on Services Act 2022 requires the application not later than fifteen days before the day the person becomes liable to be registered.
+
+Q: What happens if I do not register under the KP Act?
+A: Section 31 allows compulsory registration by written order after advance notice and a hearing, and the person is treated as registered from the date of liability. The order is appealable.
+
+Q: Where is RTO Peshawar?
+A: Tax House, Jamrud Road, Peshawar (091-9216138, 091-9216834), according to FBR's field office directory.
+
+Q: What is FBR's value for a commercial plot in University Town?
+A: S.R.O. 1710(I)/2024 values commercial property in University Town (S.No. 340) at Rs 9,030,361 per marla and residential at Rs 1,755,881.
+
+Q: Is Hayatabad valued phase by phase?
+A: No. S.R.O. 1710(I)/2024 gives one row for all phases of Hayatabad Township (S.No. 365): Rs 4,017,000 per marla commercial and Rs 1,287,500 residential.
+
+## Sole Proprietorship Registration Sialkot 2026: NTN & Export
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-sialkot
+Summary: Register a Sialkot sole proprietorship: NTN on IRIS, s.154 tax on export proceeds, PRA for services, RTO Sialkot on Kutchery Road and FBR values for Paris Road.
+
+Q: How much tax does the bank deduct from my export proceeds?
+A: Under section 154(1) the authorised dealer deducts tax at the rate in Division IV of Part III of the First Schedule when proceeds are realised; for export of goods it is 1.25%.
+
+Q: I export services from Sialkot. Does section 154 apply?
+A: No. Export of services is under section 154A: 0.25% for PSEB-registered IT and IT-enabled exporters (tax years 2024 to 2029) and 1% for other services, with a yearly opt-out under section 154A(3).
+
+Q: Where is RTO Sialkot?
+A: FBR's field office directory gives the Regional Tax Office Sialkot on Kutchery Road, Sialkot (052-9250401, 052-9250402).
+
+Q: What is the FBR value on Paris Road, Sialkot?
+A: S.R.O. 1712(I)/2024 values main Paris Road (Railway Phattak to Nullah Bhed, S.No. 706) at Rs 40,930 per square foot for a commercial open plot and Rs 44,930 built-up.
+
+Q: Can I sell my PRA-registered business to someone else?
+A: Only with the Commissioner's prior permission under rule 14(1) of PRA's Registration Rules 2012, and the buyer needs its own registration.
+
+## Sole Proprietorship Registration in Hyderabad (Sindh) 2026
+URL: https://kambohassociates.com/blogs/sole-proprietorship-registration-hyderabad
+Summary: Register a business in Hyderabad, Sindh: NTN on IRIS, RTO Hyderabad at SITE, FBR's area categories for Saddar, Shahi Bazar, Latifabad and Qasimabad, records.
+
+Q: Where is RTO Hyderabad?
+A: FBR's directory gives Regional Tax Office Hyderabad at A-49, S.I.T.E Area, Hyderabad, phone 022-9250011. Registration and returns are filed online on IRIS, so a visit is rarely needed.
+
+Q: Which FBR category is Latifabad?
+A: It depends on the part. Auto Bhan Road behind the main road (Latifabad units 3, 6, 7 and 8) is Category I in S.R.O. 1717(I)/2024; other Latifabad areas appear in lower categories of Appendix-I.
+
+Q: Is Qasimabad Category I or II?
+A: Citizen Colony and HDA Phase I and II, Qasimabad are listed in Category II, where commercial built-up property is valued at Rs 35,200 per square yard.
+
+Q: How is a two-storey shop valued?
+A: Under note (iii) of the Hyderabad table, each storey above the ground floor is valued at 25% of the ground floor value, which is covered area times the category rate.
+
+Q: Do Hyderabad jewellers need DNFBP registration?
+A: Yes. Dealers in precious metals and stones are DNFBPs, and S.R.O. 1497(I)/2026 places RTO Hyderabad's DNFBPs under the Director (DNFBPs), Karachi.
+
+Q: How long must I keep business records?
+A: Six years after the end of the tax year they relate to, under section 174(3), and until a pending proceeding ends if one is open.
 
 ## FBR Notice 114(4): Reply Guide for Non-Filers (2026)
 URL: https://kambohassociates.com/blogs/fbr-notice-114-4-non-filer-return-reply-pakistan

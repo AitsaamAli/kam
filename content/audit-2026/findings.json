@@ -16,7 +16,7 @@
  {
   "check": "P2-html-over-200kb",
   "page": "/blogs",
-  "detail": "1279749",
+  "detail": "1286442",
   "status": "reviewed",
   "note": "/blogs is 1.27 MB raw / about 150 KB gzipped (index of every guide); the others are just over 200 KB. Under Googlebot's 15 MB limit; pagination would change URLs. Report only."
  },
@@ -1055,6 +1055,13 @@
   "detail": "69: Social Security (SESSI/PESSI) Employer Compliance | Kamboh Associates",
   "status": "reviewed",
   "note": "titles may be cut in results; owner rule: do not change existing titles unless asked. Report only."
+ },
+ {
+  "check": "F1-24x7-claim",
+  "page": "/blogs/sole-proprietorship-registration-faisalabad",
+  "detail": "o. 1688(i)/2024 values commercial land around the clock tower per marla: main katchery bazaar r",
+  "status": "reviewed",
+  "note": "every hit read by hand: IRIS/SECP portal availability, 'clock tower' (Faisalabad), factories or clinics running round the clock, or our own 'we do not offer 24/7' line. No page claims 24/7 service by the firm."
  },
  {
   "check": "T3-title-over-65-chars",
