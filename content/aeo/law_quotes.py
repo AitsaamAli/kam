@@ -14,6 +14,9 @@ ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
 PDF = 'https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf'
 CHECKED = '9 December 2026'
 
+RULES = ('Income Tax Rules 2002, rule', 'as amended up to 15 September 2026',
+         'https://download1.fbr.gov.pk/Docs/20269211394336470IncomeTaxRules2002.pdf', 'FBR, Income Tax Rules PDF')
+
 Q = {
  'wealth-statement.html': ('116(3)', 'Where a person, who has furnished a wealth statement, discovers any omission or wrong statement therein, he may, without prejudice to any liability incurred by him under any provision of this Ordinance, furnish a revised wealth statement along with the revised wealth reconciliation and the reasons for filing revised wealth statement, under intimation to the Commissioner in the prescribed form and manner, at any time before the receipt of notice under sub-section (9) of section 122, for the tax year to which it relates.'),
  'blogs/atl-surcharge-2026-pakistan.html': ('182A(1)(a)', 'where a person fails to file a return of income under section 114 by the due date as specified in section 118 or by the date as extended by the Board under section 214A or extended by the Commissioner under section 119, as the case may be, such person shall— (a) not be included in the active taxpayers\' list for the year for which return was not filed within the due date'),
@@ -70,9 +73,21 @@ Q = {
  'blogs/sole-proprietor-supply-of-goods-withholding-153-pakistan.html': ('164(1)', 'Every person collecting tax under Division II of this Part or deducting tax from a payment under Division III of this Part or deducting or collecting tax under Chapter XII shall, at the time of collection or deduction of the tax, furnish to the person from whom the tax has been collected or to whom the payment from which tax has been deducted has been made, copies of the Computerized Payment Receipt (CPR) or any other equivalent document along with a certificate setting out the amount of tax collected or deducted and such other particulars as may be prescribed', '13 December 2026'),
  'blogs/sole-proprietor-unpaid-supplier-bills-section-34-pakistan.html': ('34(3)', 'Subject to this Ordinance, an amount shall be payable by a person when all the events that determine liability have occurred and the amount of the liability can be determined with reasonable accuracy.', '13 December 2026'),
  'blogs/sole-proprietor-family-members-salary-pakistan.html': ('85(5)(i)', 'In this section, – (i) ‘relative’ in relation to an individual, means — (a) an ancestor, a descendant of any of the grandparents, or an adopted child, of the individual, or of a spouse of the individual; or (b) a spouse of the individual or of any person specified in clause (a);', '13 December 2026'),
+ 'blogs/business-removed-from-fbr-iris-profile-sole-proprietor.html': ('181(3)', 'Taxpayers’ registration scheme shall be regulated through the rules to be notified by the Board.', '13 December 2026'),
+ 'blogs/restore-removed-business-iris-modification-registration-rule-82.html': ('181(1)', 'Every taxpayer including a person selling digitally ordered goods or services from within Pakistan using online marketplace or a courier service, as the case may be, shall apply in the prescribed form and in the prescribed manner for registration.', '13 December 2026'),
+ 'blogs/business-missing-from-ntn-profile-effects-pakistan.html': ('181AA(1)', 'Notwithstanding anything contained in any law, for the time being in force, any application for commercial or industrial connection of electricity or natural gas, shall not be processed and such connection shall not be provided unless the person applying for electricity or gas connection is registered under section 181.', '13 December 2026'),
+ 'blogs/file-return-business-removed-iris-profile-pakistan.html': ('181(4)', 'From tax year 2015 and onwards, in case of individuals having Computerized National Identity Card (CNIC) issued by the National Database and Registration Authority, CNIC shall be used as National Tax Number.', '13 December 2026'),
+ 'blogs/fbr-registration-modified-without-hearing-rule-82-pakistan.html': ('82(4)', 'The Commissioner may, after examining available information, particulars, data or documents, making such inquiry as he may deem necessary and providing reasonable opportunity of being heard to a person, make modifications in registration of a person.', '13 December 2026', RULES),
 }
 
-def block(sec, text, checked=CHECKED):
+def block(sec, text, checked=CHECKED, law=None):
+    if law:
+        name, asof, pdf, label = law
+        return ('<figure class="ka-law" style="margin:0 0 24px;padding:14px 18px;border-left:4px solid #1e3a8a;background:#f8fafc;border-radius:8px">'
+                '<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a;font-size:.9rem">What the law says</p>'
+                f'<blockquote cite="{pdf}" style="margin:0;font-style:italic;color:#1E293B;line-height:1.7">“{html.escape(text, quote=False)}”</blockquote>'
+                f'<figcaption style="margin-top:8px;font-size:.82rem;color:#475569">{name} {sec}, {asof}. '
+                f'Source: <a href="{pdf}" rel="noopener" target="_blank">{label}</a>. Checked {checked}.</figcaption></figure>')
     return ('<figure class="ka-law" style="margin:0 0 24px;padding:14px 18px;border-left:4px solid #1e3a8a;background:#f8fafc;border-radius:8px">'
             '<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a;font-size:.9rem">What the law says</p>'
             f'<blockquote cite="{PDF}" style="margin:0;font-style:italic;color:#1E293B;line-height:1.7">“{html.escape(text, quote=False)}”</blockquote>'

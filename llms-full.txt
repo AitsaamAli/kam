@@ -757,6 +757,122 @@ A: Yes. Enter tax deducted by employers, banks and others to see the balance pay
 Q: Is the estimate final?
 A: No. Exempt income, separate-rule income and tax credits can change the result. Confirm figures in the return on IRIS.
 
+## Business Removed From Your FBR IRIS Profile? What to Do
+URL: https://kambohassociates.com/blogs/business-removed-from-fbr-iris-profile-sole-proprietor
+Summary: Your sole proprietorship is missing from your IRIS registration. What the Income Tax Rules allow FBR to change, what still applies to you, and how to fix it.
+
+Q: My business is missing from my IRIS registration. Am I still registered with FBR?
+A: Usually yes. Under section 181(4) of the Income Tax Ordinance an individual's CNIC is used as the National Tax Number, and rule 80 treats an e-enrolled individual as registered. A missing business is a change in a particular of that registration.
+
+Q: Can FBR remove my business from my registration without telling me?
+A: Rule 82(4) of the Income Tax Rules lets the Commissioner modify a registration only after examining the information, making inquiry and providing a reasonable opportunity of being heard. If you had no notice or hearing, raise it in writing and, if needed, with the Federal Tax Ombudsman.
+
+Q: How do I get my business back on my FBR registration?
+A: File a modification of registration under rule 82(1) giving the business name, address and principal activity, with evidence. If the Commissioner refuses, you can file a representation to the Chief Commissioner within 30 days under rule 82(3).
+
+Q: Do I still have to file my return if the business is not shown?
+A: Yes. Your duty to file under section 114 and the tax on your business income do not depend on what the Businesses section shows. Include the business income in the return.
+
+Q: Will I be removed from the Active Taxpayers List because my business was removed?
+A: Not by that alone. Rule 81B(2) includes a person in the ATL if the return for the latest tax year is filed by the due date. Late filers are included on paying the surcharge under section 182A.
+
+Q: Did FBR announce why businesses were removed from profiles?
+A: When we checked FBR's notifications and the news on 13 December 2026, we found no official notice explaining such removals. Ask for the order or notice in your own case rather than relying on general explanations.
+
+Q: Is there a penalty for not updating my business details myself?
+A: Yes. Row 4 of the section 182 table provides a penalty of Rs 5,000 for failing to notify material changes in the particulars of registration.
+
+Q: What is the time limit for a complaint to the Federal Tax Ombudsman?
+A: Six months from the day you first had notice of the matter, under section 10(3) of the FTO Ordinance 2000. The Ombudsman may accept a later complaint in special circumstances.
+
+## FBR Changed Your Registration Without a Hearing (Rule 82)
+URL: https://kambohassociates.com/blogs/fbr-registration-modified-without-hearing-rule-82-pakistan
+Summary: Rule 82 lets the Commissioner change a registration only after inquiry and a hearing. How to get the order, object, and go to the Chief Commissioner or FTO.
+
+Q: Can the Commissioner change my FBR registration without hearing me?
+A: Rule 82(4) of the Income Tax Rules 2002 allows the Commissioner to modify a registration after examining information, making inquiry and providing a reasonable opportunity of being heard. A change without a hearing departs from that procedure.
+
+Q: How long do I have to file a representation against a registration decision?
+A: Thirty days from the Commissioner's decision on your modification form, under rule 82(3), to the concerned Chief Commissioner.
+
+Q: Can the Federal Tax Ombudsman help if my business was removed from my registration?
+A: The FTO investigates maladministration, which under section 2(3) of the FTO Ordinance includes decisions contrary to rules and neglect or delay. A registration changed without the hearing required by rule 82(4) can be complained about within six months.
+
+Q: What should my objection letter contain?
+A: Your name and CNIC, the business particulars originally registered, the date you noticed the change, a statement that no notice or hearing was received if true, a reference to rule 82(4), and evidence that the business is running.
+
+Q: Can FBR cancel my whole registration?
+A: Under rule 82(5) the Commissioner may cancel a registration only after inquiry, discharge of all outstanding liabilities, a reasonable opportunity of being heard and an order in writing.
+
+Q: Is a registration decision appealable to the Commissioner (Appeals)?
+A: The rules provide a representation to the Chief Commissioner for registration decisions (rules 81(2) and 82(3)). The appeal route under the Ordinance is for assessment and similar orders.
+
+## Restore a Removed Business on IRIS: Rule 82 Modification
+URL: https://kambohassociates.com/blogs/restore-removed-business-iris-modification-registration-rule-82
+Summary: Put your sole proprietorship back on your FBR registration: rule 82(1) modification, the particulars needed, evidence, the Commissioner's decision, next steps.
+
+Q: How do I add back a business that was removed from my FBR registration?
+A: File a modification of registration under rule 82(1) of the Income Tax Rules 2002, the change-of-particulars form in IRIS, giving the business name, address and principal activity, with evidence.
+
+Q: Should I make a new NTN for my business?
+A: No. An individual's CNIC is the NTN under section 181(4). A sole proprietorship is added to your existing registration; a second registration creates a duplicate record.
+
+Q: What documents prove my business exists?
+A: A tenancy or ownership document, a commercial utility bill for the address, recent invoices, a bank statement, the last return showing business income, and photographs of the signboard.
+
+Q: What if the Commissioner refuses my modification?
+A: File a representation before the concerned Chief Commissioner within thirty days of the decision, under rule 82(3).
+
+Q: What if my modification stays pending for weeks?
+A: Follow up in writing with your RTO. Delay is part of maladministration under section 2(3) of the FTO Ordinance, so a complaint to the Federal Tax Ombudsman is possible within six months.
+
+Q: Is there a penalty for not updating my business details?
+A: Row 4 of the section 182 table provides a Rs 5,000 penalty for failing to notify material changes in the particulars of registration.
+
+## Business Missing From Your NTN: Effects on Trade and Banks
+URL: https://kambohassociates.com/blogs/business-missing-from-ntn-profile-effects-pakistan
+Summary: What a business missing from your FBR registration affects: NTN on invoices, s.153 deductions, commercial electricity, bank loans and LCs, and what stays.
+
+Q: Does a business missing from my NTN registration change my tax?
+A: No. Your CNIC remains your NTN under section 181(4), your business income remains taxable, and your Active Taxpayers List status depends on filing the return on time under rule 81B(2).
+
+Q: Can I still quote my NTN on invoices if the business is not shown?
+A: Yes. Rule 83(2) requires you to quote your NTN in commercial transactions and cash memos. Quote your CNIC-based NTN and restore the business particulars as soon as possible.
+
+Q: Will tax deducted by my customers still be credited to me?
+A: Withholding agents report deductions against your NTN or CNIC, so the credit is linked to you. Collect the section 164 certificates and reconcile them before filing.
+
+Q: Can I get a commercial electricity connection if my business is not on my registration?
+A: Section 181AA requires the applicant to be registered under section 181. You are registered through your CNIC, but the utility company may ask for the business, so restore it or show the modification you filed.
+
+Q: Do I need to display my NTN at my shop?
+A: Yes. Section 181C and rule 83(1) require a person with business income who has an NTN to display it at a conspicuous place at every place of business.
+
+Q: Should I open a new registration for the business?
+A: No. Restore the business on your existing registration through a modification under rule 82(1). A second registration creates a duplicate record.
+
+## Filing Your Return When the Business Is Missing From IRIS
+URL: https://kambohassociates.com/blogs/file-return-business-removed-iris-profile-pakistan
+Summary: Your business vanished from IRIS but the return is due. How to declare business income, keep the ATL, file the wealth statement, and revise an earlier return.
+
+Q: Do I need to file my income tax return if my business was removed from IRIS?
+A: Yes. Section 114 decides who must file, and it does not depend on the business particulars in your registration. File under your CNIC, which is your NTN.
+
+Q: Where do I show my business income if the business is not listed?
+A: Under the business head, as before. Restore the business on your registration through a modification if the return form needs it; do not move the income to another head.
+
+Q: Will I stay on the Active Taxpayers List?
+A: If you file the return for the latest tax year by the due date, rule 81B(2) includes you. If you file late, you are included after paying the section 182A surcharge, Rs 25,000 for an individual.
+
+Q: I filed my return without the business income. Can I correct it?
+A: Yes. Section 114(6) allows a revised return with written reasons and revised accounts where needed. The Commissioner's approval is not needed if you revise within 60 days of filing, and is deemed given if no order is made within 60 days of seeking it.
+
+Q: Do I still include business assets in my wealth statement?
+A: Yes. Section 116(2) requires resident individuals filing a return to file a wealth statement, and business assets and liabilities are yours.
+
+Q: What was the due date for tax year 2026 returns?
+A: FBR extended the due date for individuals to 31 October 2026. Returns filed after that are late, with the section 182 penalty and the section 182A surcharge for ATL inclusion.
+
 ## Business Loss Carry Forward for Sole Proprietors (s.57)
 URL: https://kambohassociates.com/blogs/sole-proprietor-business-loss-carry-forward-pakistan
 Summary: How a sole proprietor's business loss is set off and carried forward under sections 56 and 57: six years, oldest first, and depreciation with no time limit.
@@ -1141,9 +1257,6 @@ A: Yes. Section 34(5A) taxes the value of a benefit from a trading liability, su
 
 Q: Does section 34(5) apply if I keep cash-basis books?
 A: In practice no, because on cash basis expenses are deducted only when paid, so there is no unpaid deducted liability.
-
-Q: Does the three-year rule apply if I keep my books on a cash basis?
-A: In practice no. A cash-basis person deducts expenditure only when it is paid under section 33, so there is no unpaid deducted liability for section 34(5) to add back.
 
 Q: Does section 34(5) apply to loans I owe?
 A: No. It applies to liabilities for expenditure you deducted, such as purchases and expenses. Loan principal was never deducted, so it is outside the rule.

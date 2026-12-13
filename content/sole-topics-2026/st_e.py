@@ -321,8 +321,6 @@ UNPAID = post(
          "Yes. Section 34(5A) taxes the value of a benefit from a trading liability, such as a waiver, in the tax year you receive it."),
         ("Does section 34(5) apply if I keep cash-basis books?",
          "In practice no, because on cash basis expenses are deducted only when paid, so there is no unpaid deducted liability."),
-        ("Does the three-year rule apply if I keep my books on a cash basis?",
-         "In practice no. A cash-basis person deducts expenditure only when it is paid under section 33, so there is no unpaid deducted liability for section 34(5) to add back."),
         ("Does section 34(5) apply to loans I owe?",
          "No. It applies to liabilities for expenditure you deducted, such as purchases and expenses. Loan principal was never deducted, so it is outside the rule."),
         ("A bill is disputed. Does the three-year rule still apply?",

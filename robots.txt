@@ -1,6 +1,6 @@
 # ============================================
 # robots.txt — kambohassociates.com
-# Last updated: 2026-08-17
+# Last updated: 2026-12-13
 # Strategy: open to search + AI, block only utility/aggressive-scraper paths
 # ============================================
 
@@ -105,6 +105,8 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-# ---------- Sitemap ----------
+# ---------- Sitemaps ----------
+# Tax site: sitemap.xml (guides, services, city pages). Web development section (/digital): sitemap-digital.xml.
+# Plain-text site summary: https://kambohassociates.com/llms.txt
 Sitemap: https://kambohassociates.com/sitemap.xml
 Sitemap: https://kambohassociates.com/sitemap-digital.xml
