@@ -20,6 +20,13 @@ PLAN = {
     # its only in-text links were 'income tax slabs' anchors, retargeted to the slab page by fix_anchor_targets.py
     'blogs/how-to-file-income-tax-return-fbr-iris-2026.html': ['/blogs/income-tax-return-filing-pakistan'],
     'blogs/tax-return-salaried-employee-pakistan.html': ['/blogs/income-tax-return-filing-pakistan'],
+    # 16 Dec 2026: pages reachable only through the JS list on /blogs, or at depth 4 without it (IL6c / IL6d)
+    'blogs/tax-return-for-freelancers-2026.html': ['/blogs/freelancers-extra-15-days-file-tax-return-pakistan'],
+    'blogs/freelancer-tax-pakistan-2026.html': ['/blogs/freelancers-extra-15-days-file-tax-return-pakistan'],
+    'blogs/overseas-pakistani-tax-filing-2026.html': ['/blogs/overseas-pakistanis-ntn-filing-october-15-extension'],
+    'blogs/ntn-registration-overseas-pakistanis-guide.html': ['/blogs/overseas-pakistanis-ntn-filing-october-15-extension'],
+    'blogs/tax-return-deadline-passed-31-october-2026-next-steps.html': ['/blogs/will-fbr-extend-deadline-again-after-october-15-pakistan', '/blogs/15-day-countdown-checklist-file-tax-return-october-15-pakistan'],
+    'blogs/kamboh-associates-reviews-pakistan-tax-consultant.html': ['/blogs/how-to-verify-tax-consultant-legitimate-pakistan'],
 }
 
 
