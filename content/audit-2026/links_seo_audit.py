@@ -166,7 +166,7 @@ def main():
         clean = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split()) if s else ""
         links = list(p.links)
         if u == "/blogs":   # the listing is rendered by JS from a data array: count those links as hub links
-            links += [(m, "", "body", "") for m in re.findall(r'link:\s*"(/[^"]+)"', t)]
+            links += [(m, "", "js", "") for m in re.findall(r'link:\s*"(/[^"]+)"', t)]
         pages[u] = dict(file=f, links=links, noindex=bool(robots and "noindex" in robots.group(1).lower()),
                         title=clean(title.group(1)) if title else "", h1=clean(h1.group(1)) if h1 else "",
                         kw=[k.strip() for k in html.unescape(kw.group(1)).split(",") if k.strip()] if kw else [],
@@ -184,6 +184,7 @@ def main():
     indexable = {u for u, d in pages.items() if not d["noindex"]}
     inbound = defaultdict(lambda: defaultdict(set))   # target -> zone -> {sources}
     graph = defaultdict(set)
+    graph_html = defaultdict(set)   # links present in the HTML itself (no JS rendering)
     anchor_targets = defaultdict(set)
     for u, d in pages.items():
         n_int = 0
@@ -216,6 +217,8 @@ def main():
             z = "hub" if u == "/blogs" else zone
             inbound[tgt][z].add(u)
             graph[u].add(tgt)
+            if zone != "js":
+                graph_html[u].add(tgt)
             if zone == "body":
                 body_out.add(tgt)
                 a_ = anchor.lower().strip(" .:→>")
@@ -255,6 +258,21 @@ def main():
             add("IL6-unreachable-from-homepage", u, "no link path from /")
         elif depth[u] > 3:
             add("IL6b-click-depth-over-3", u, f"depth {depth[u]}")
+
+    # same walk without the JS-rendered /blogs list: what a crawler that does not run JavaScript can reach
+    dh = {"/": 0}
+    q = deque(["/"])
+    while q:
+        x = q.popleft()
+        for y in graph_html.get(x, ()):
+            if y not in dh:
+                dh[y] = dh[x] + 1
+                q.append(y)
+    for u in sorted(indexable):
+        if u in depth and u not in dh:
+            add("IL6c-reachable-only-through-js-list", u, "no plain HTML link path from /")
+        elif u in dh and dh[u] > 3 and depth.get(u, 0) <= 3:
+            add("IL6d-html-click-depth-over-3", u, f"depth {dh[u]} without the JS list")
 
     for a_, ts in sorted(anchor_targets.items()):
         if len(ts) > 1:
@@ -307,6 +325,7 @@ def main():
     out = os.path.join(ROOT, "content/audit-2026/links_seo_findings.json")
     json.dump({"pages_scanned": len(pages), "redirected_files_skipped": len(shadowed), "indexable": len(indexable),
                "guides_indexable": sum(1 for u in indexable if u.startswith("/blogs/")),
+               "indexable_urls": sorted(indexable),
                "findings": findings}, open(out, "w"), indent=1, ensure_ascii=False)
     cnt = defaultdict(int)
     for f in findings:

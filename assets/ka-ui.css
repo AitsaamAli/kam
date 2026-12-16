@@ -146,3 +146,6 @@ h2[id]{scroll-margin-top:88px}
 .consult-card>h3{font-family:var(--font-serif,'Cormorant Garamond',Georgia,serif)!important;font-size:1.1rem!important;margin:0 0 8px!important;line-height:1.25!important;font-weight:700}
 .step-content>h3{font-size:.95rem!important;font-weight:600!important;color:var(--text,#0F172A);margin:0 0 5px!important;line-height:1.35!important;font-family:inherit!important}
 .cl>h3{font-size:.93rem!important;font-weight:700!important;color:#0F172A;margin:0 0 14px!important;line-height:1.35!important;font-family:inherit!important}
+/* Phones: no sideways scroll (16 Dec 2026, content/audit-2026/browser_scan.js). Grid children may shrink below their
+   content width, and wide tables scroll inside themselves instead of widening the page. */
+@media (max-width:767px){article,aside,main,.article-body,.guide-body,.sidebar,[class*=grid]>*{min-width:0;max-width:100%}article table,.guide-body table,main table,.container table{display:block;max-width:100%;overflow-x:auto}}

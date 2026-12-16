@@ -7,7 +7,7 @@
 No titles, meta descriptions, canonicals, robots tags, H1s or URLs are changed."""
 import glob, html, re, sys
 
-V = "6"
+V = "7"
 CSS = f'<link rel="stylesheet" href="/assets/ka-ui.css?v={V}"/>'
 JS = f'<script src="/assets/ka-ui.js?v={V}" defer></script>'
 SKIP = ('content/', 'content-batches/', 'reports/', 'seo_output/', 'searchops-team/', 'outreach/', 'project-history/',
@@ -221,7 +221,8 @@ def apply(f):
     if f.startswith('blogs/') or re.search(r'class="(?:article-body|article|prose)[ "]', t):
         if not home and f not in ('blogs.html',):
             t = toc(t)
-    # shared assets + phone bar
+    # shared assets + phone bar (an older ?v= link is updated in place, never duplicated)
+    t = re.sub(r'/assets/ka-ui\.(css|js)\?v=\d+', lambda m: f'/assets/ka-ui.{m.group(1)}?v={V}', t)
     if CSS not in t and '</head>' in t:
         t = t.replace('</head>', CSS + '\n</head>', 1)
     if JS not in t and '</body>' in t:
